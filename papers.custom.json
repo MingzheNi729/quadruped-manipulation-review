@@ -1,1 +1,2246 @@
-{"schemaVersion":1,"papers":[]}
+{
+  "schemaVersion": 1,
+  "papers": [
+    {
+      "title": "MimicAgent: Quadruped Skills via Prompt-to-Trajectory Generation",
+      "authors": [
+        "Lucky Kant Nayak",
+        "Narayanan Palghat Parameswaran",
+        "Neehar Peri",
+        "Deva Ramanan"
+      ],
+      "year": "2026",
+      "arxiv": "2609.24145",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.24145v1",
+      "pdf": "https://arxiv.org/pdf/2609.24145v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "imitation",
+        "agility"
+      ],
+      "platforms": [
+        "Unitree Go2",
+        "Unitree Go2-W"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Prompt-generated reference trajectories guide reinforcement learning for dynamic quadruped skills. The study includes simulation and physical deployment, with both legged and wheeled Go2 embodiments; the wheeled platform should be distinguished when comparing skills.",
+      "hardwareEvidence": "Prompt-generated reference trajectories guide reinforcement learning for dynamic quadruped skills. The study includes simulation and physical deployment, with both legged and wheeled Go2 embodiments; the wheeled platform should be distinguished when comparing skills.",
+      "hardwareSource": "https://arxiv.org/html/2609.24145v1",
+      "resources": {
+        "code": [
+          {
+            "url": "https://github.com/Luckykantnayak/mimicagent-datagen",
+            "label": "Reference trajectory generation",
+            "source": "https://luckykantnayak.github.io/mimic-agent/",
+            "license": "",
+            "openSource": false
+          }
+        ],
+        "projects": [
+          {
+            "url": "https://luckykantnayak.github.io/mimic-agent/",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2609.24145v1"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-21T05:56:20Z",
+        "sourceUpdated": "2026-09-21T05:56:20Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review",
+        "codeLicenseEvidence": "GitHub repository API checked; No license detected; do not label open source."
+      }
+    },
+    {
+      "title": "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types",
+      "authors": [
+        "James Zhu",
+        "David Ologan",
+        "George Ortiz",
+        "Thomas Chun Fai Lee",
+        "Selvin Garcia Gonzalez",
+        "Ardalan Tajbakhsh",
+        "Pinhas Ben-Tzvi",
+        "Aaron M. Johnson"
+      ],
+      "year": "2026",
+      "arxiv": "2609.22073",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.22073v1",
+      "pdf": "https://arxiv.org/pdf/2609.22073v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "locomotion",
+        "trajectory",
+        "mpc",
+        "rl"
+      ],
+      "platforms": [
+        "Unitree Go2",
+        "Ghost Spirit 40"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Studies duty factor as a predictor of locomotion robustness across trajectory optimization with LQR, learned control, and centroidal MPC. Narrow-terrain hardware experiments complement simulation; results concern gait selection rather than arm manipulation.",
+      "hardwareEvidence": "Studies duty factor as a predictor of locomotion robustness across trajectory optimization with LQR, learned control, and centroidal MPC. Narrow-terrain hardware experiments complement simulation; results concern gait selection rather than arm manipulation.",
+      "hardwareSource": "https://arxiv.org/html/2609.22073v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-18T17:57:08Z",
+        "sourceUpdated": "2026-09-18T17:57:08Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "OmniMimic: Dynamics-completed Motion Augmentation for Multi-style Omnidirectional Quadruped Locomotion",
+      "authors": [
+        "Sheng Wu",
+        "Guoqiang Zhao",
+        "Zhe Yang",
+        "Fei Teng",
+        "Zhikun Zhou",
+        "Yanlin Yang",
+        "Zheng Fang",
+        "Hong Zheng",
+        "Yaonan Wang",
+        "Kailun Yang"
+      ],
+      "year": "2026",
+      "arxiv": "2609.20566",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.20566v1",
+      "pdf": "https://arxiv.org/pdf/2609.20566v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "imitation",
+        "rl",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Extends animal demonstrations to backward, lateral, and turning locomotion through motion augmentation and dynamics completion. A shared policy with gait-specific residual experts supports multiple gait styles. Simulation comparisons and a qualitative hardware transfer section are reported.",
+      "hardwareEvidence": "Extends animal demonstrations to backward, lateral, and turning locomotion through motion augmentation and dynamics completion. A shared policy with gait-specific residual experts supports multiple gait styles. Simulation comparisons and a qualitative hardware transfer section are reported.",
+      "hardwareSource": "https://arxiv.org/html/2609.20566v1",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://omnimimic.github.io/",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2609.20566v1"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-17T15:28:48Z",
+        "sourceUpdated": "2026-09-17T15:28:48Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Mechanical Precision Weeding with a Quadruped Robot",
+      "authors": [
+        "Ruben Beumer",
+        "Tom Janssen",
+        "René van de Molengraft",
+        "Duarte Antunes"
+      ],
+      "year": "2026",
+      "arxiv": "2609.20048",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.20048v1",
+      "pdf": "https://arxiv.org/pdf/2609.20048v1",
+      "scope": "adjacent",
+      "topics": [
+        "control",
+        "systems"
+      ],
+      "subtopics": [
+        "contact",
+        "wbc",
+        "long-horizon"
+      ],
+      "platforms": [
+        "Boston Dynamics Spot"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Uses a rigidly mounted milling tool for precision weeding, moving the robot body through leg actuation while its feet remain stationary. Indoor and outdoor proof-of-concept experiments assess weeding. This is fixed-tool quadrupedal manipulation, not an independently actuated robot arm.",
+      "hardwareEvidence": "Uses a rigidly mounted milling tool for precision weeding, moving the robot body through leg actuation while its feet remain stationary. Indoor and outdoor proof-of-concept experiments assess weeding. This is fixed-tool quadrupedal manipulation, not an independently actuated robot arm.",
+      "hardwareSource": "https://arxiv.org/html/2609.20048v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-17T10:53:45Z",
+        "sourceUpdated": "2026-09-17T10:53:45Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "DR-MPC: Fast and Feasible Dynamics-Relaxed Model-Predictive Control for Legged Locomotion",
+      "authors": [
+        "Run Wang",
+        "Alapati Tuerxun",
+        "Shuo Liu",
+        "Wei Xiao",
+        "Ján Drgoňa",
+        "Yilin Mo",
+        "Liang Wu"
+      ],
+      "year": "2026",
+      "arxiv": "2609.20035",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.20035v1",
+      "pdf": "https://arxiv.org/pdf/2609.20035v1",
+      "scope": "locomotion",
+      "topics": [
+        "control"
+      ],
+      "subtopics": [
+        "mpc",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Reformulates locomotion MPC with dynamics penalties and box constraints, using a structured interior-point solver to reduce computation. Simulation and onboard Go1 experiments are reported. Code is promised after publication; no released repository was verified in this check.",
+      "hardwareEvidence": "Reformulates locomotion MPC with dynamics penalties and box constraints, using a structured interior-point solver to reduce computation. Simulation and onboard Go1 experiments are reported. Code is promised after publication; no released repository was verified in this check.",
+      "hardwareSource": "https://arxiv.org/html/2609.20035v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-17T10:38:33Z",
+        "sourceUpdated": "2026-09-17T10:38:33Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Feedback-Modulated Harmonic Policies for Quadruped Locomotion",
+      "authors": [
+        "Yixuan Jia",
+        "Steven Roche",
+        "Jonathan P. How"
+      ],
+      "year": "2026",
+      "arxiv": "2609.17946",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.17946v1",
+      "pdf": "https://arxiv.org/pdf/2609.17946v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "locomotion",
+        "transfer"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Represents joint trajectories with command-conditioned Fourier series and feedback modulation of offsets, gains, frequency, and phase. Simulation analysis and physical Go2 trials examine the representation. Reported peak speed is provisional and based on onboard estimation.",
+      "hardwareEvidence": "Represents joint trajectories with command-conditioned Fourier series and feedback modulation of offsets, gains, frequency, and phase. Simulation analysis and physical Go2 trials examine the representation. Reported peak speed is provisional and based on onboard estimation.",
+      "hardwareSource": "https://arxiv.org/html/2609.17946v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-16T00:08:37Z",
+        "sourceUpdated": "2026-09-16T00:08:37Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Adaptive-MHE : A Sampling-Based Adaptive MPC for Legged Loco-Manipulation via Moving Horizon Estimation",
+      "authors": [
+        "Hossein Keshavarz",
+        "Alejandro Ramirez-Serrano",
+        "Majid Khadiv"
+      ],
+      "year": "2026",
+      "arxiv": "2609.17832",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.17832v1",
+      "pdf": "https://arxiv.org/pdf/2609.17832v1",
+      "scope": "adjacent",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "mpc",
+        "contact",
+        "wbc",
+        "transfer"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Couples online moving-horizon parameter estimation with sampling-based MPC to adapt to object mass and terrain friction. Go1 box-pushing experiments use body or leg interaction rather than an independent arm. Parameter estimation and controller adaptation should be assessed separately.",
+      "hardwareEvidence": "Couples online moving-horizon parameter estimation with sampling-based MPC to adapt to object mass and terrain friction. Go1 box-pushing experiments use body or leg interaction rather than an independent arm. Parameter estimation and controller adaptation should be assessed separately.",
+      "hardwareSource": "https://arxiv.org/html/2609.17832v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-15T20:49:39Z",
+        "sourceUpdated": "2026-09-15T20:49:39Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Figure identity and source checked in primary HTML; remotely linked, not copied.",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2609.17832v1/Flowchart.png",
+        "source": "https://arxiv.org/html/2609.17832v1#S4.F2",
+        "figureLabel": "Figure 2",
+        "caption": "Author figure: Adaptive-MHE : A Sampling-Based Adaptive MPC for Legged Loco-Manipulation via Moving Horizon Estimation. Linked from the versioned arXiv article; attribution and source retained.",
+        "alt": "Method or benchmark overview from Adaptive-MHE : A Sampling-Based Adaptive MPC for Legged Loco-Manipulation via Moving Horizon Estimation"
+      }
+    },
+    {
+      "title": "LEAP: Learning Emergent Active Perception for Quadruped Navigation",
+      "authors": [
+        "Ü. Bora Gökbakan",
+        "Stéphane Caron",
+        "Philippe Souères"
+      ],
+      "year": "2026",
+      "arxiv": "2609.17628",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.17628v1",
+      "pdf": "https://arxiv.org/pdf/2609.17628v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "perceptive-locomotion",
+        "rl",
+        "scene"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Learns active gaze for navigation toward visually discovered goals without adding a separate perception reward. Egocentric depth belief maps support gaze-invariant policy inputs. The reported quadrupedal locomotion integration is evaluated in physics simulation, not demonstrated hardware deployment.",
+      "hardwareEvidence": "Learns active gaze for navigation toward visually discovered goals without adding a separate perception reward. Egocentric depth belief maps support gaze-invariant policy inputs. The reported quadrupedal locomotion integration is evaluated in physics simulation, not demonstrated hardware deployment.",
+      "hardwareSource": "https://arxiv.org/abs/2609.17628v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-15T08:05:06Z",
+        "sourceUpdated": "2026-09-15T08:05:06Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "DeViGrasp: Robust Visual Mobile Grasping for Quadruped Manipulators under Degraded Perception",
+      "authors": [
+        "Liang Zhou",
+        "Jiaming Su",
+        "Yancong Wei",
+        "Kangkang Dong",
+        "Houde Liu"
+      ],
+      "year": "2026",
+      "arxiv": "2609.22278",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.22278v1",
+      "pdf": "https://arxiv.org/pdf/2609.22278v1",
+      "scope": "direct",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "vision",
+        "rl",
+        "evaluation"
+      ],
+      "platforms": [
+        "Unitree B1"
+      ],
+      "arms": [
+        "Unitree Z1"
+      ],
+      "setting": "simulation",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Introduces a mobile-grasping benchmark with occlusion, depth noise, mask dropout, and target jitter. A teacher-student policy combines grasp-aware supervision with temporal target memory. Quantitative experiments use B1-Z1 in Isaac Gym; supplementary Go2 demonstrations do not establish equivalent hardware validation.",
+      "hardwareEvidence": "Introduces a mobile-grasping benchmark with occlusion, depth noise, mask dropout, and target jitter. A teacher-student policy combines grasp-aware supervision with temporal target memory. Quantitative experiments use B1-Z1 in Isaac Gym; supplementary Go2 demonstrations do not establish equivalent hardware validation.",
+      "hardwareSource": "https://arxiv.org/html/2609.22278v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-12T12:44:24Z",
+        "sourceUpdated": "2026-09-12T12:44:24Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Figure identity and source checked in primary HTML; remotely linked, not copied.",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2609.22278v1/figure1.png",
+        "source": "https://arxiv.org/html/2609.22278v1#Sx1.F1",
+        "figureLabel": "Figure 1",
+        "caption": "Author figure: DeViGrasp: Robust Visual Mobile Grasping for Quadruped Manipulators under Degraded Perception. Linked from the versioned arXiv article; attribution and source retained.",
+        "alt": "Method or benchmark overview from DeViGrasp: Robust Visual Mobile Grasping for Quadruped Manipulators under Degraded Perception"
+      }
+    },
+    {
+      "title": "Force-Aware Reinforcement Learning with Hybrid Sensorless Force Estimation for Wheeled-Legged Loco-Manipulation",
+      "authors": [
+        "Xuanqi Zeng",
+        "Jiaming Wang",
+        "Tianlin Zhang",
+        "Lingwei Zhang",
+        "Botian Xu",
+        "Weipeng Xia",
+        "Zhongyu Li",
+        "Yun-Hui Liu"
+      ],
+      "year": "2026",
+      "arxiv": "2609.13779",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.13779v1",
+      "pdf": "https://arxiv.org/pdf/2609.13779v1",
+      "scope": "adjacent",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "contact",
+        "tactile",
+        "rl",
+        "wbc"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Combines a generalized momentum observer, contact-constrained projection, and learned residual correction to estimate interaction force for whole-body policies. Simulation and hardware tasks include valve rotation, wiping, and door interaction. The platform is wheeled-legged with an arm; model names remain unrecorded.",
+      "hardwareEvidence": "Combines a generalized momentum observer, contact-constrained projection, and learned residual correction to estimate interaction force for whole-body policies. Simulation and hardware tasks include valve rotation, wiping, and door interaction. The platform is wheeled-legged with an arm; model names remain unrecorded.",
+      "hardwareSource": "https://arxiv.org/html/2609.13779v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-12T07:46:53Z",
+        "sourceUpdated": "2026-09-12T07:46:53Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Figure identity and source checked in primary HTML; remotely linked, not copied.",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2609.13779v1/figure_2_simple_new.png",
+        "source": "https://arxiv.org/html/2609.13779v1#S1.F2",
+        "figureLabel": "Figure 2",
+        "caption": "Author figure: Force-Aware Reinforcement Learning with Hybrid Sensorless Force Estimation for Wheeled-Legged Loco-Manipulation. Linked from the versioned arXiv article; attribution and source retained.",
+        "alt": "Method or benchmark overview from Force-Aware Reinforcement Learning with Hybrid Sensorless Force Estimation for Wheeled-Legged Loco-Manipulation"
+      }
+    },
+    {
+      "title": "Gait-Dependent Effects on Quadruped Locomotion for Load-Carrying using Passive Mechanism",
+      "authors": [
+        "Giovanni B. Dessy",
+        "Claudio Semini",
+        "Victor Barasuol"
+      ],
+      "year": "2026",
+      "arxiv": "2609.11059",
+      "version": "v2",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.11059v2",
+      "pdf": "https://arxiv.org/pdf/2609.11059v2",
+      "scope": "adjacent",
+      "topics": [
+        "control"
+      ],
+      "subtopics": [
+        "contact",
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Examines how passive-arm stiffness and damping affect quadrupedal payload carrying. Crawl-gait simulations evaluate support-polygon ZMP margins, while trot is treated as passive-arm excitation. A passive mechanism is not an independently actuated manipulator; these results are supporting dynamics evidence.",
+      "hardwareEvidence": "Examines how passive-arm stiffness and damping affect quadrupedal payload carrying. Crawl-gait simulations evaluate support-polygon ZMP margins, while trot is treated as passive-arm excitation. A passive mechanism is not an independently actuated manipulator; these results are supporting dynamics evidence.",
+      "hardwareSource": "https://arxiv.org/abs/2609.11059v2",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-10T04:05:12Z",
+        "sourceUpdated": "2026-09-18T03:30:46Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Extending the Speed Limit of Quadrupedal Locomotion via Refined Actuator Modeling and Adaptive Command Scheduling",
+      "authors": [
+        "Yucheng Tao",
+        "Shaowen Cheng",
+        "Guorong Lan",
+        "Yanyan Yuan",
+        "Yongbin Jin",
+        "Hongtao Wang"
+      ],
+      "year": "2026",
+      "arxiv": "2609.13289",
+      "version": "v1",
+      "doi": "10.1109/LRA.2026.3726387",
+      "url": "https://arxiv.org/abs/2609.13289v1",
+      "pdf": "https://arxiv.org/pdf/2609.13289v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "agility",
+        "transfer"
+      ],
+      "platforms": [
+        "BlackPanther2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Combines refined actuator dynamics, curriculum learning, and adaptive command scheduling for high-speed quadrupedal locomotion. Experiments use BlackPanther2. Treadmill and outdoor speed measurements are distinct test conditions, and the results do not measure manipulation capability.",
+      "hardwareEvidence": "Combines refined actuator dynamics, curriculum learning, and adaptive command scheduling for high-speed quadrupedal locomotion. Experiments use BlackPanther2. Treadmill and outdoor speed measurements are distinct test conditions, and the results do not measure manipulation capability.",
+      "hardwareSource": "https://arxiv.org/html/2609.13289v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-09T08:45:38Z",
+        "sourceUpdated": "2026-09-09T08:45:38Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Actuator Dynamics Curricula for Narrow-Viability Tasks in Legged Robot Learning",
+      "authors": [
+        "Kousheek Chakraborty",
+        "Chandan K. Rajendra",
+        "Ayham Alharbat",
+        "Abeje Y. Mersha"
+      ],
+      "year": "2026",
+      "arxiv": "2609.09492",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.09492v1",
+      "pdf": "https://arxiv.org/pdf/2609.09492v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "agility",
+        "transfer"
+      ],
+      "platforms": [
+        "Boston Dynamics Spot"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Uses a curriculum over simulated joint stiffness to make difficult motions learnable before returning to identified actuator dynamics. A quadrupedal-to-handstand transition on Spot is studied in simulation and transferred to hardware. The work addresses exploration viability and actuator modeling.",
+      "hardwareEvidence": "Uses a curriculum over simulated joint stiffness to make difficult motions learnable before returning to identified actuator dynamics. A quadrupedal-to-handstand transition on Spot is studied in simulation and transferred to hardware. The work addresses exploration viability and actuator modeling.",
+      "hardwareSource": "https://arxiv.org/html/2609.09492v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-08T22:14:27Z",
+        "sourceUpdated": "2026-09-08T22:14:27Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "From LLM-Generated Specifications to Learned Quadruped Locomotion",
+      "authors": [
+        "Merve Atasever",
+        "Keyan Azbijari",
+        "Cagan Bakirci",
+        "Alfredo Reina Corona",
+        "Tolga Izdas",
+        "Richard Yang",
+        "Erdem Biyik",
+        "Jyotirmoy V. Deshmukh"
+      ],
+      "year": "2026",
+      "arxiv": "2609.07111",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.07111v1",
+      "pdf": "https://arxiv.org/pdf/2609.07111v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "imitation",
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Converts language-model-generated temporal-logic specifications into locomotion rewards after checking them against expert trajectories. PPO policies are evaluated in MuJoCo XLA for commanded speeds and gait structure. The primary abstract supports simulation results; hardware transfer is not established here.",
+      "hardwareEvidence": "Converts language-model-generated temporal-logic specifications into locomotion rewards after checking them against expert trajectories. PPO policies are evaluated in MuJoCo XLA for commanded speeds and gait structure. The primary abstract supports simulation results; hardware transfer is not established here.",
+      "hardwareSource": "https://arxiv.org/html/2609.07111v1",
+      "resources": {
+        "code": [
+          {
+            "url": "https://github.com/M-Atasever/STL-based-Quadruped-Locomotion",
+            "label": "STL locomotion code",
+            "source": "https://stl-locomotion.github.io/",
+            "license": "",
+            "openSource": false
+          }
+        ],
+        "projects": [
+          {
+            "url": "https://stl-locomotion.github.io/",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2609.07111v1"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-07T06:53:53Z",
+        "sourceUpdated": "2026-09-07T06:53:53Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review",
+        "codeLicenseEvidence": "GitHub repository API checked; No license detected; do not label open source."
+      }
+    },
+    {
+      "title": "Design and Attitude Control of an Underwater Quadruped Robot",
+      "authors": [
+        "Davide Molinaroli",
+        "Mohit Singh",
+        "Kostas Alexis"
+      ],
+      "year": "2026",
+      "arxiv": "2609.09217",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.09217v1",
+      "pdf": "https://arxiv.org/pdf/2609.09217v1",
+      "scope": "locomotion",
+      "topics": [
+        "control"
+      ],
+      "subtopics": [
+        "wbc",
+        "locomotion"
+      ],
+      "platforms": [
+        "Custom underwater quadruped"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Presents a waterproof quadruped design and an attitude controller based on underwater drag and rotation errors on SO(3). Simulation and water-tank experiments evaluate orientation tracking. The associated repository contains mechanical CAD, not a verified complete training pipeline.",
+      "hardwareEvidence": "Presents a waterproof quadruped design and an attitude controller based on underwater drag and rotation errors on SO(3). Simulation and water-tank experiments evaluate orientation tracking. The associated repository contains mechanical CAD, not a verified complete training pipeline.",
+      "hardwareSource": "https://arxiv.org/html/2609.09217v1",
+      "resources": {
+        "code": [
+          {
+            "url": "https://github.com/ntnu-arl/uw-quadruped-cad",
+            "label": "Underwater quadruped CAD",
+            "source": "https://ntnu-arl.github.io/underwater-quadruped/",
+            "license": "BSD-3-Clause",
+            "openSource": false
+          }
+        ],
+        "projects": [
+          {
+            "url": "https://ntnu-arl.github.io/underwater-quadruped/",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2609.09217v1"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-06T17:19:31Z",
+        "sourceUpdated": "2026-09-06T17:19:31Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review",
+        "codeLicenseEvidence": "GitHub repository API checked; BSD-3-Clause detected; runtime retains conservative public-code label."
+      }
+    },
+    {
+      "title": "MulDP: Multimodal Diffusion Policy for Autonomous Quadruped Parkour Navigation across Complex Terrains",
+      "authors": [
+        "Kangmai Hu",
+        "Yueqi Zhang",
+        "Peng Zhai",
+        "Xiaoyi Wei",
+        "Jiabin Hu",
+        "Zhixiang Liu",
+        "Quancheng Qian",
+        "Lihua Zhang"
+      ],
+      "year": "2026",
+      "arxiv": "2609.03984",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.03984v1",
+      "pdf": "https://arxiv.org/pdf/2609.03984v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "diffusion",
+        "perceptive-locomotion",
+        "agility",
+        "imitation"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Uses multimodal diffusion to generate navigation velocity commands from vision, proprioception, and goals. A quadruped parkour dataset supports learning anticipatory behavior. The paper reports simulation and real-world navigation experiments; dataset and code release availability require separate verification.",
+      "hardwareEvidence": "Uses multimodal diffusion to generate navigation velocity commands from vision, proprioception, and goals. A quadruped parkour dataset supports learning anticipatory behavior. The paper reports simulation and real-world navigation experiments; dataset and code release availability require separate verification.",
+      "hardwareSource": "https://arxiv.org/html/2609.03984v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-03T15:19:17Z",
+        "sourceUpdated": "2026-09-03T15:19:17Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "FWBC-VLA: Force-Aware Whole-Body Compensation for Contact-Rich Loco-Manipulation",
+      "authors": [
+        "Yutian Zhang",
+        "Siyuan Ma",
+        "Liwen Yang",
+        "Yang Li",
+        "Ce Hao",
+        "Haozhen Chi",
+        "Dong Wei",
+        "Qiaojun Yu",
+        "Dibo Hou"
+      ],
+      "year": "2026",
+      "arxiv": "2609.03889",
+      "version": "v2",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.03889v2",
+      "pdf": "https://arxiv.org/pdf/2609.03889v2",
+      "scope": "adjacent",
+      "topics": [
+        "control",
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "contact",
+        "tactile",
+        "wbc",
+        "vision"
+      ],
+      "platforms": [
+        "DeepRobotics M20S"
+      ],
+      "arms": [
+        "CM1"
+      ],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Connects vision-language action generation with sensorless contact estimates and whole-body compensation. Experiments use an M20S wheeled-legged quadruped with a CM1 arm for wiping and door opening. The announced demonstration dataset should not be treated as already released training code.",
+      "hardwareEvidence": "Connects vision-language action generation with sensorless contact estimates and whole-body compensation. Experiments use an M20S wheeled-legged quadruped with a CM1 arm for wiping and door opening. The announced demonstration dataset should not be treated as already released training code.",
+      "hardwareSource": "https://arxiv.org/html/2609.03889v2",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://ytydt-reuz.github.io/FWBC-VLA/",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2609.03889v2"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-03T14:10:47Z",
+        "sourceUpdated": "2026-09-04T04:51:57Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Figure identity and source checked in primary HTML; remotely linked, not copied.",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2609.03889v2/Pics/framework.png",
+        "source": "https://arxiv.org/html/2609.03889v2#S4.F3",
+        "figureLabel": "Figure 3",
+        "caption": "Author figure: FWBC-VLA: Force-Aware Whole-Body Compensation for Contact-Rich Loco-Manipulation. Linked from the versioned arXiv article; attribution and source retained.",
+        "alt": "Method or benchmark overview from FWBC-VLA: Force-Aware Whole-Body Compensation for Contact-Rich Loco-Manipulation"
+      }
+    },
+    {
+      "title": "QLAUN: A Research-Oriented, Robust, Agile, Modular, and Affordable Torque-Controlled Quadruped Robot",
+      "authors": [
+        "Mohamad S. Moudallal",
+        "Noel J. Maalouf"
+      ],
+      "year": "2026",
+      "arxiv": "2609.03623",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.03623v1",
+      "pdf": "https://arxiv.org/pdf/2609.03623v1",
+      "scope": "locomotion",
+      "topics": [
+        "control"
+      ],
+      "subtopics": [
+        "locomotion"
+      ],
+      "platforms": [
+        "QLAUN"
+      ],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Describes a modular, largely 3D-printed torque-controlled quadruped with interchangeable legs, quasi-direct-drive actuators, and compliant feet. This extended abstract emphasizes platform design. Its robustness and agility goals should not be read as independently validated benchmark results.",
+      "hardwareEvidence": "Describes a modular, largely 3D-printed torque-controlled quadruped with interchangeable legs, quasi-direct-drive actuators, and compliant feet. This extended abstract emphasizes platform design. Its robustness and agility goals should not be read as independently validated benchmark results.",
+      "hardwareSource": "https://arxiv.org/html/2609.03623v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-03T10:12:50Z",
+        "sourceUpdated": "2026-09-03T10:12:50Z",
+        "evidenceDepth": "targeted full text",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Exploring Nonlinear Body Oscillations for Natural Quadruped Gaits",
+      "authors": [
+        "Annika Schmidt",
+        "Davide Calzolari",
+        "Arne Sachtler",
+        "Florian Loeffl",
+        "Daniel Seidel",
+        "Milan Hermann",
+        "Robert Burger",
+        "Thomas Gumpert",
+        "Antonin Raffin",
+        "Tristan Ehlert",
+        "Maximilian Pries",
+        "David Wandinger",
+        "Florian Schmidt",
+        "Manuel Keppler",
+        "Jinoh Lee",
+        "Alin Albu-Schäffer"
+      ],
+      "year": "2026",
+      "arxiv": "2609.00539",
+      "version": "v3",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.00539v3",
+      "pdf": "https://arxiv.org/pdf/2609.00539v3",
+      "scope": "locomotion",
+      "topics": [
+        "control"
+      ],
+      "subtopics": [
+        "locomotion",
+        "contact"
+      ],
+      "platforms": [
+        "eBert"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Investigates nonlinear normal modes of a compliant quadruped to obtain multiple gaits through mechanical resonance. Simulations and eBert hardware examine how inertia, gravity, and elasticity shape movement. This is locomotion and mechanism-design evidence rather than arm coordination.",
+      "hardwareEvidence": "Investigates nonlinear normal modes of a compliant quadruped to obtain multiple gaits through mechanical resonance. Simulations and eBert hardware examine how inertia, gravity, and elasticity shape movement. This is locomotion and mechanism-design evidence rather than arm coordination.",
+      "hardwareSource": "https://arxiv.org/abs/2609.00539v3",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-01T01:25:11Z",
+        "sourceUpdated": "2026-09-09T08:47:56Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Control Synthesis against LTL Specifications with Long-Run Visit Proportion Objectives",
+      "authors": [
+        "Zhiyuan Huang",
+        "Zhao Tong",
+        "Jiakai Li",
+        "Chenrui Xiang",
+        "Bingzhuo Zhong"
+      ],
+      "year": "2026",
+      "arxiv": "2609.24865",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.24865v1",
+      "pdf": "https://arxiv.org/pdf/2609.24865v1",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "tamp",
+        "long-horizon"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Synthesizes paths satisfying temporal-logic requirements while controlling long-run visit proportions and overall cost. Quadruped experiments illustrate persistent task allocation. Robot model details are not established by the checked abstract.",
+      "hardwareEvidence": "Synthesizes paths satisfying temporal-logic requirements while controlling long-run visit proportions and overall cost. Quadruped experiments illustrate persistent task allocation. Robot model details are not established by the checked abstract.",
+      "hardwareSource": "https://arxiv.org/abs/2609.24865v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-21T16:36:48Z",
+        "sourceUpdated": "2026-09-21T16:36:48Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Anticipatory Robot Goalkeeping via Monotone Optimal Stopping",
+      "authors": [
+        "Hao E. Zhang",
+        "Ruize Geng",
+        "Yisen Li",
+        "Yaru Niu",
+        "Yikai Wang",
+        "Raihan Haque",
+        "Khalil Zbiss",
+        "Guanyang Luo",
+        "Hui-ping Wang",
+        "H. Eric Tseng",
+        "Ding Zhao"
+      ],
+      "year": "2026",
+      "arxiv": "2609.23976",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.23976v1",
+      "pdf": "https://arxiv.org/pdf/2609.23976v1",
+      "scope": "adjacent",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "agility",
+        "contact"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Combines a learned quadruped saving controller with an optimal-stopping rule that balances information gathering against diminishing interception opportunity. Simulation and robot experiments study goalkeeping. This is whole-body interaction, not independent-arm manipulation.",
+      "hardwareEvidence": "Combines a learned quadruped saving controller with an optimal-stopping rule that balances information gathering against diminishing interception opportunity. Simulation and robot experiments study goalkeeping. This is whole-body interaction, not independent-arm manipulation.",
+      "hardwareSource": "https://arxiv.org/abs/2609.23976v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-21T01:17:28Z",
+        "sourceUpdated": "2026-09-21T01:17:28Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "AcousticDiffusion: Semantically Conditioned Audio-Guided Diffusion Policy for Search-and-Rescue Assistance",
+      "authors": [
+        "Iana Zhura",
+        "Didar Seyidov",
+        "Dmitrii Plotnikov",
+        "Hajira Amjad",
+        "Miguel Altamirano Cabrera",
+        "Dzmitry Tsetserukou"
+      ],
+      "year": "2026",
+      "arxiv": "2609.21792",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.21792v1",
+      "pdf": "https://arxiv.org/pdf/2609.21792v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "diffusion",
+        "scene",
+        "long-horizon"
+      ],
+      "platforms": [
+        "ZSL-1"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Combines audio semantics, Bayesian source beliefs, and diffusion waypoint generation to approach human callers. Recorded-audio evaluation and ZSL-1 deployment use different conditions; hardware localization remains imperfect. No arm is involved.",
+      "hardwareEvidence": "Combines audio semantics, Bayesian source beliefs, and diffusion waypoint generation to approach human callers. Recorded-audio evaluation and ZSL-1 deployment use different conditions; hardware localization remains imperfect. No arm is involved.",
+      "hardwareSource": "https://arxiv.org/abs/2609.21792v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-18T14:05:48Z",
+        "sourceUpdated": "2026-09-18T14:05:48Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "A Scene Language Model for Open-Vocabulary Scene Mapping",
+      "authors": [
+        "Adam Lilja",
+        "Fabio Hübel",
+        "Siming He",
+        "Junsheng Fu",
+        "Claire Tomlin",
+        "Lars Hammarstrand",
+        "Jitendra Malik",
+        "Jonas Frey",
+        "Marco Pavone"
+      ],
+      "year": "2026",
+      "arxiv": "2609.21400",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.21400v1",
+      "pdf": "https://arxiv.org/pdf/2609.21400v1",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "scene",
+        "long-horizon"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Maintains an open-vocabulary scene map as a structured text object list updated by a vision-language model. Retrieval and localization benchmarks accompany an edge-device quadruped demonstration. Code availability is claimed by the authors and checked separately.",
+      "hardwareEvidence": "Maintains an open-vocabulary scene map as a structured text object list updated by a vision-language model. Retrieval and localization benchmarks accompany an edge-device quadruped demonstration. Code availability is claimed by the authors and checked separately.",
+      "hardwareSource": "https://arxiv.org/abs/2609.21400v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-18T07:16:18Z",
+        "sourceUpdated": "2026-09-18T07:16:18Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review",
+        "resourceStatus": "Author-listed project returned HTTP 404; omitted until reachable."
+      }
+    },
+    {
+      "title": "LOInK: Learned Optimal Inverse Kinematics via Structured Neural Surrogate Models",
+      "authors": [
+        "Michael Somerfield",
+        "Damian Abood",
+        "Ruigang Wang",
+        "Ian R. Manchester"
+      ],
+      "year": "2026",
+      "arxiv": "2609.21275",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.21275v1",
+      "pdf": "https://arxiv.org/pdf/2609.21275v1",
+      "scope": "background",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "trajectory",
+        "hybrid"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Learns a structured invertible representation for generating low-cost inverse-kinematics solutions. Examples include a quadrupedal climbing robot, a separate manipulator, and a soft actuator. These examples do not establish a quadruped carrying an arm.",
+      "hardwareEvidence": "Learns a structured invertible representation for generating low-cost inverse-kinematics solutions. Examples include a quadrupedal climbing robot, a separate manipulator, and a soft actuator. These examples do not establish a quadruped carrying an arm.",
+      "hardwareSource": "https://arxiv.org/abs/2609.21275v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-18T03:41:25Z",
+        "sourceUpdated": "2026-09-18T03:41:25Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Dynamics-Induced Commitment in Learning-Based Robotic Penalty Kicks",
+      "authors": [
+        "Ruize Geng",
+        "Hao E. Zhang",
+        "Yisen Li",
+        "Yikai Wang",
+        "H. Eric Tseng",
+        "Ding Zhao"
+      ],
+      "year": "2026",
+      "arxiv": "2609.21100",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.21100v1",
+      "pdf": "https://arxiv.org/pdf/2609.21100v1",
+      "scope": "adjacent",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "wbc",
+        "agility"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Studies when physical dynamics commit a quadruped goalkeeper to a terminal response in a humanoid-quadruped penalty game. Fixed whole-body skills support analysis of high-level strategies. The two robots are separate embodiments, not a single quadruped-arm system.",
+      "hardwareEvidence": "Studies when physical dynamics commit a quadruped goalkeeper to a terminal response in a humanoid-quadruped penalty game. Fixed whole-body skills support analysis of high-level strategies. The two robots are separate embodiments, not a single quadruped-arm system.",
+      "hardwareSource": "https://arxiv.org/abs/2609.21100v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-17T21:21:35Z",
+        "sourceUpdated": "2026-09-17T21:21:35Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review",
+        "resourceStatus": "Author-listed project returned HTTP 404; omitted until reachable."
+      }
+    },
+    {
+      "title": "SmellDiffusion: Diffusion-Based Quadruped Navigation with Olfactory Scene Graphs",
+      "authors": [
+        "Faith Ogunwoye",
+        "Iana Zhura",
+        "Hajira Amjad",
+        "Timofei Kozlov",
+        "Didar Seyidov",
+        "Dmitrii Plotnikov",
+        "Fedor Fedorov",
+        "Dzmitry Tsetserukou"
+      ],
+      "year": "2026",
+      "arxiv": "2609.20624",
+      "version": "v2",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.20624v2",
+      "pdf": "https://arxiv.org/pdf/2609.20624v2",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "diffusion",
+        "scene",
+        "long-horizon"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Builds olfactory scene graphs and diffusion navigation for locating named gas sources. Controlled flow and Gazebo evaluations separate source estimation from planning. Best-of-ten sampling costs more than a single proposal; hardware deployment is not established.",
+      "hardwareEvidence": "Builds olfactory scene graphs and diffusion navigation for locating named gas sources. Controlled flow and Gazebo evaluations separate source estimation from planning. Best-of-ten sampling costs more than a single proposal; hardware deployment is not established.",
+      "hardwareSource": "https://arxiv.org/abs/2609.20624v2",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-17T16:09:04Z",
+        "sourceUpdated": "2026-09-18T12:11:23Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "CoRef-GS: Cooperative Referring Gaussian Splatting for Multi-Agent Scene Understanding",
+      "authors": [
+        "Zhikun Zhou",
+        "Kunyu Peng",
+        "Runyi Yang",
+        "Junhao Cai",
+        "Di Wen",
+        "Ruiping Liu",
+        "Danda Pani Paudel",
+        "Yi Zhou",
+        "Luc Van Gool",
+        "Kailun Yang"
+      ],
+      "year": "2026",
+      "arxiv": "2609.20586",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.20586v1",
+      "pdf": "https://arxiv.org/pdf/2609.20586v1",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "scene",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Aligns and fuses semantic Gaussian maps for viewpoint-dependent language grounding across robots. A dual-quadruped benchmark includes simulated and real indoor scenes. Claimed future code and benchmark release is not equivalent to a verified released implementation.",
+      "hardwareEvidence": "Aligns and fuses semantic Gaussian maps for viewpoint-dependent language grounding across robots. A dual-quadruped benchmark includes simulated and real indoor scenes. Claimed future code and benchmark release is not equivalent to a verified released implementation.",
+      "hardwareSource": "https://arxiv.org/abs/2609.20586v1",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://github.com/ruojiruoli17/CoRef-GS",
+            "label": "Project repository (code release pending)",
+            "source": "https://arxiv.org/abs/2609.20586v1"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-17T15:39:25Z",
+        "sourceUpdated": "2026-09-17T15:39:25Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review",
+        "resourceStatus": "Repository has README and assets only. Not counted as released implementation."
+      }
+    },
+    {
+      "title": "RoboFind: Multi-Agent Personalized Object Search for People Who Are Blind or Have Low Vision",
+      "authors": [
+        "Ruiping Liu",
+        "Shaofang Quan",
+        "Qian Yin",
+        "Jingqi Zhang",
+        "Junwei Zheng",
+        "Yufan Chen",
+        "Di Wen",
+        "Weijia Fan",
+        "Kailun Yang",
+        "M. Saquib Sarfraz",
+        "Tamim Asfour",
+        "Kunyu Peng",
+        "Rainer Stiefelhagen"
+      ],
+      "year": "2026",
+      "arxiv": "2609.20330",
+      "version": "v2",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.20330v2",
+      "pdf": "https://arxiv.org/pdf/2609.20330v2",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "vision",
+        "long-horizon",
+        "scene"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Uses a smartphone to teach personal object identity and a quadruped to search, verify candidates, and recover from unsuccessful searches. Real-robot missions assess object finding for accessibility. Detection and verification do not imply physical object retrieval.",
+      "hardwareEvidence": "Uses a smartphone to teach personal object identity and a quadruped to search, verify candidates, and recover from unsuccessful searches. Real-robot missions assess object finding for accessibility. Detection and verification do not imply physical object retrieval.",
+      "hardwareSource": "https://arxiv.org/abs/2609.20330v2",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-17T13:04:23Z",
+        "sourceUpdated": "2026-09-18T07:13:27Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Quantifying Mechanical Intelligence in Legged Robots with Information Theory",
+      "authors": [
+        "Zach J. Patterson"
+      ],
+      "year": "2026",
+      "arxiv": "2609.19588",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.19588v1",
+      "pdf": "https://arxiv.org/pdf/2609.19588v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "systems"
+      ],
+      "subtopics": [
+        "locomotion",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Uses information-theoretic measures to study how compliance and transmission design influence control demands. Analysis ranges from simplified actuators to learned quadruped locomotion in simulation. The work proposes mechanism metrics rather than reporting arm-manipulation capability.",
+      "hardwareEvidence": "Uses information-theoretic measures to study how compliance and transmission design influence control demands. Analysis ranges from simplified actuators to learned quadruped locomotion in simulation. The work proposes mechanism metrics rather than reporting arm-manipulation capability.",
+      "hardwareSource": "https://arxiv.org/abs/2609.19588v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-17T02:15:11Z",
+        "sourceUpdated": "2026-09-17T02:15:11Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "PIVOT: Perception-aware Independent Viewpoint Online Optimization",
+      "authors": [
+        "Yuyang Chen",
+        "Shekoufeh Sadeghi",
+        "Charuvahan Adhivarahan",
+        "Elton Lemos",
+        "Chen Wang",
+        "Sanjeev J. Koppal",
+        "Karthik Dantu"
+      ],
+      "year": "2026",
+      "arxiv": "2609.19510",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.19510v1",
+      "pdf": "https://arxiv.org/pdf/2609.19510v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "scene",
+        "perceptive-locomotion",
+        "trajectory"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Optimizes independently steerable sensor viewpoints along a fixed translation path to improve feature visibility. Simulations and quadruped experiments evaluate localization and viewing direction. Sensor steering should not be classified as an object-manipulating arm.",
+      "hardwareEvidence": "Optimizes independently steerable sensor viewpoints along a fixed translation path to improve feature visibility. Simulations and quadruped experiments evaluate localization and viewing direction. Sensor steering should not be classified as an object-manipulating arm.",
+      "hardwareSource": "https://arxiv.org/abs/2609.19510v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-16T23:53:04Z",
+        "sourceUpdated": "2026-09-16T23:53:04Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "GLAMDRING: Gait Learning And Morphology co-Design via Reinforcement LearnING of CPGs",
+      "authors": [
+        "Amogh Joshi",
+        "Kaushik Roy"
+      ],
+      "year": "2026",
+      "arxiv": "2609.19452",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.19452v1",
+      "pdf": "https://arxiv.org/pdf/2609.19452v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Co-designs quadruped link geometry, actuator choices, and oscillator-based gait policies under velocity, power, and payload constraints. Candidate designs are evaluated using logged operating envelopes. A physical demonstration supplements the design study; model names remain unrecorded.",
+      "hardwareEvidence": "Co-designs quadruped link geometry, actuator choices, and oscillator-based gait policies under velocity, power, and payload constraints. Candidate designs are evaluated using logged operating envelopes. A physical demonstration supplements the design study; model names remain unrecorded.",
+      "hardwareSource": "https://arxiv.org/abs/2609.19452v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-16T21:37:32Z",
+        "sourceUpdated": "2026-09-16T21:37:32Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Winning a Won Game: Strict Reach-Avoid-Stay Control Barrier Functions for High-Dimensional Black-Box Systems",
+      "authors": [
+        "Donggeon David Oh",
+        "Duy P. Nguyen",
+        "Gongkai Yuan",
+        "Qingchen Li",
+        "Jaime Fernández Fisac",
+        "Haimin Hu"
+      ],
+      "year": "2026",
+      "arxiv": "2609.19449",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.19449v1",
+      "pdf": "https://arxiv.org/pdf/2609.19449v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "trajectory",
+        "agility"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Develops a reach-avoid-stay safety filter for black-box systems, combining learned values with conditions for safe target residence. Quadruped gap jumping is evaluated in simulation and hardware. The theoretical assumptions and approximate learned implementation should remain distinct.",
+      "hardwareEvidence": "Develops a reach-avoid-stay safety filter for black-box systems, combining learned values with conditions for safe target residence. Quadruped gap jumping is evaluated in simulation and hardware. The theoretical assumptions and approximate learned implementation should remain distinct.",
+      "hardwareSource": "https://arxiv.org/abs/2609.19449v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-16T21:32:18Z",
+        "sourceUpdated": "2026-09-16T21:32:18Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "RecMorph: Topology-Guided Spatial Recurrence for Generalized Morphology Control",
+      "authors": [
+        "Quanrui Rao",
+        "Yong Liu",
+        "Xueming Xiao",
+        "Yingbo Luo",
+        "Kun Wu",
+        "Zhenyu Xu",
+        "Meibao Yao"
+      ],
+      "year": "2026",
+      "arxiv": "2609.18359",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.18359v1",
+      "pdf": "https://arxiv.org/pdf/2609.18359v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go1",
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Uses topology-guided recurrent computation to share control across robot morphologies. Procedural-body benchmarks and a quadruped transfer study evaluate generalization and inference efficiency, including physical Go1 and Go2 trials. Cross-platform results do not establish arm coordination.",
+      "hardwareEvidence": "Uses topology-guided recurrent computation to share control across robot morphologies. Procedural-body benchmarks and a quadruped transfer study evaluate generalization and inference efficiency, including physical Go1 and Go2 trials. Cross-platform results do not establish arm coordination.",
+      "hardwareSource": "https://arxiv.org/abs/2609.18359v1",
+      "resources": {
+        "code": [
+          {
+            "url": "https://github.com/quanruirao/RecMorph",
+            "label": "Morphology control code",
+            "source": "https://arxiv.org/abs/2609.18359v1",
+            "openSource": false
+          }
+        ],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-16T09:17:43Z",
+        "sourceUpdated": "2026-09-16T09:17:43Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review",
+        "codeLicenseEvidence": "Source directories verified through GitHub contents API; no top-level license found; not labeled open source."
+      }
+    },
+    {
+      "title": "Hamilton-Jacobi Reachability for Hybrid Systems: Unified Goal-Driven Control with Safety Guarantees",
+      "authors": [
+        "Javier Borquez",
+        "Shuang Peng",
+        "Somil Bansal"
+      ],
+      "year": "2026",
+      "arxiv": "2609.17430",
+      "version": "v1",
+      "doi": "10.1177/02783649261477777",
+      "url": "https://arxiv.org/abs/2609.17430v1",
+      "pdf": "https://arxiv.org/pdf/2609.17430v1",
+      "scope": "locomotion",
+      "topics": [
+        "control"
+      ],
+      "subtopics": [
+        "trajectory",
+        "contact"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Extends Hamilton-Jacobi reachability to hybrid systems with continuous dynamics and discrete modes. Safety filters and reach-avoid policies are evaluated in simulation and quadruped hardware. Guarantees depend on the modeled uncertainty and computed safe sets.",
+      "hardwareEvidence": "Extends Hamilton-Jacobi reachability to hybrid systems with continuous dynamics and discrete modes. Safety filters and reach-avoid policies are evaluated in simulation and quadruped hardware. Guarantees depend on the modeled uncertainty and computed safe sets.",
+      "hardwareSource": "https://arxiv.org/abs/2609.17430v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-15T16:42:23Z",
+        "sourceUpdated": "2026-09-15T16:42:23Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Understanding User Preferences of a Slope-Aware Variable-Admittance Filter for a Robot Guide Dog",
+      "authors": [
+        "Federico Esposito",
+        "Mario Selvaggio",
+        "Aaron Link",
+        "Fabio Ruggiero"
+      ],
+      "year": "2026",
+      "arxiv": "2609.15362",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.15362v1",
+      "pdf": "https://arxiv.org/pdf/2609.15362v1",
+      "scope": "adjacent",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "contact",
+        "tactile"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Studies slope-aware admittance for physical guidance through a rigid handle on a quadruped. Simulation and a study with blindfolded sighted participants compare stiffness and damping strategies. The participant population and rigid-handle embodiment limit generalization.",
+      "hardwareEvidence": "Studies slope-aware admittance for physical guidance through a rigid handle on a quadruped. Simulation and a study with blindfolded sighted participants compare stiffness and damping strategies. The participant population and rigid-handle embodiment limit generalization.",
+      "hardwareSource": "https://arxiv.org/abs/2609.15362v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-14T10:44:12Z",
+        "sourceUpdated": "2026-09-14T10:44:12Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Global Path Planner with Multi-Model Switching",
+      "authors": [
+        "Pietro Gori",
+        "Francesco Iotti",
+        "Eduard Zelenay",
+        "Rastislav Marko",
+        "Michele Pierallini",
+        "Franco Angelini",
+        "Gabriele Pannocchia",
+        "Manolo Garabini"
+      ],
+      "year": "2026",
+      "arxiv": "2609.13015",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.13015v1",
+      "pdf": "https://arxiv.org/pdf/2609.13015v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "systems"
+      ],
+      "subtopics": [
+        "tamp",
+        "trajectory"
+      ],
+      "platforms": [
+        "Artaban"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Combines terrain-aware path planning with switching kinematic models and pure-pursuit tracking. Simulation includes an Artaban quadruped and a separate quadrotor. Results do not establish hardware deployment or quadruped-arm manipulation.",
+      "hardwareEvidence": "Combines terrain-aware path planning with switching kinematic models and pure-pursuit tracking. Simulation includes an Artaban quadruped and a separate quadrotor. Results do not establish hardware deployment or quadruped-arm manipulation.",
+      "hardwareSource": "https://arxiv.org/abs/2609.13015v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-11T16:12:53Z",
+        "sourceUpdated": "2026-09-11T16:12:53Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "SCQ: Stabilizing Conservative Q-Learning with Sigmoid-Bounded Entropy",
+      "authors": [
+        "Xiefeng Wu",
+        "Shu Zhang",
+        "Zhaojie Chu",
+        "Mingyu Hu"
+      ],
+      "year": "2026",
+      "arxiv": "2609.12749",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.12749v1",
+      "pdf": "https://arxiv.org/pdf/2609.12749v1",
+      "scope": "background",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "transfer"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Modifies conservative Q-learning with a bounded positive entropy formulation to stabilize offline-to-online learning. Benchmarks and several physical robot types include a quadruped. Separate manipulation and locomotion embodiments should not be combined into arm-equipped quadruped evidence.",
+      "hardwareEvidence": "Modifies conservative Q-learning with a bounded positive entropy formulation to stabilize offline-to-online learning. Benchmarks and several physical robot types include a quadruped. Separate manipulation and locomotion embodiments should not be combined into arm-equipped quadruped evidence.",
+      "hardwareSource": "https://arxiv.org/abs/2609.12749v1",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://scq-rl.github.io",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2609.12749v1"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-11T11:59:52Z",
+        "sourceUpdated": "2026-09-11T11:59:52Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Harness Robotic OS: A Unified Embodied-Agent Runtime for Closed-Loop Quadruped Inspection",
+      "authors": [
+        "Yaoyuan Yan",
+        "Zhiyou Heng",
+        "Haoxiang Jie",
+        "Gang Liu",
+        "Hongjie Yan",
+        "Wei Zhou"
+      ],
+      "year": "2026",
+      "arxiv": "2609.11225",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.11225v1",
+      "pdf": "https://arxiv.org/pdf/2609.11225v1",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "scene",
+        "tamp",
+        "long-horizon"
+      ],
+      "platforms": [
+        "Vbot"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Organizes quadruped inspection around a shared runtime, reusable skills, multimodal analysis, memory, and monitored updates. The Argos prototype uses Vbot for residential inspection. Reported navigation and alarm metrics apply to the tested deployment setting.",
+      "hardwareEvidence": "Organizes quadruped inspection around a shared runtime, reusable skills, multimodal analysis, memory, and monitored updates. The Argos prototype uses Vbot for residential inspection. Reported navigation and alarm metrics apply to the tested deployment setting.",
+      "hardwareSource": "https://arxiv.org/abs/2609.11225v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-10T08:25:46Z",
+        "sourceUpdated": "2026-09-10T08:25:46Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Breaking speed scaling in quadrupedal robots via Huygens' coupled-pendulum dynamics",
+      "authors": [
+        "Yucheng Tao",
+        "Yongbin Jin",
+        "Shaowen Cheng",
+        "Xianwei Liu",
+        "Yanyan Yuan",
+        "Yanhong Liang",
+        "Chengkai Su",
+        "Chaojie Fu",
+        "Guorong Lan",
+        "Wei Yang",
+        "Hongtao Wang"
+      ],
+      "year": "2026",
+      "arxiv": "2609.13290",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.13290v1",
+      "pdf": "https://arxiv.org/pdf/2609.13290v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "agility",
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Analyzes inter-limb inertial coupling and co-optimizes mechanism parameters to reduce peak torque requirements during fast running. A physical sprint demonstration supports the design argument. Robot model and code release remain unrecorded in this abstract-level check.",
+      "hardwareEvidence": "Analyzes inter-limb inertial coupling and co-optimizes mechanism parameters to reduce peak torque requirements during fast running. A physical sprint demonstration supports the design argument. Robot model and code release remain unrecorded in this abstract-level check.",
+      "hardwareSource": "https://arxiv.org/abs/2609.13290v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-09T10:58:20Z",
+        "sourceUpdated": "2026-09-09T10:58:20Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning",
+      "authors": [
+        "Pietro Noah Crestaz",
+        "Mohamed Yassine Kabouri",
+        "Nicolas Mansard",
+        "Andrea Del Prete"
+      ],
+      "year": "2026",
+      "arxiv": "2609.08853",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.08853v1",
+      "pdf": "https://arxiv.org/pdf/2609.08853v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "hybrid",
+        "agility"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Alternates planner-guided and policy-generated transitions when training a state-value critic for model-based reinforcement learning. Benchmark evaluation accompanies transfer to a Go2 handstand. A dynamic balance task is distinct from manipulation with an arm.",
+      "hardwareEvidence": "Alternates planner-guided and policy-generated transitions when training a state-value critic for model-based reinforcement learning. Benchmark evaluation accompanies transfer to a Go2 handstand. A dynamic balance task is distinct from manipulation with an arm.",
+      "hardwareSource": "https://arxiv.org/abs/2609.08853v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-08T15:05:16Z",
+        "sourceUpdated": "2026-09-08T15:05:16Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Open-Set Ego-Noise Separation for Legged-Robot Audition via Annotation-Free Adaptation and Pretrained-Model Transfer",
+      "authors": [
+        "Koki Shoda",
+        "Jun Younes Louhi Kasahara",
+        "Aoba Koyanagi",
+        "Qi An",
+        "Atsushi Yamashita"
+      ],
+      "year": "2026",
+      "arxiv": "2609.07440",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.07440v1",
+      "pdf": "https://arxiv.org/pdf/2609.07440v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "diffusion",
+        "transfer"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Adapts a pretrained audio separator using automatically selected robot-noise clips. Bipedal and quadrupedal recordings support evaluation of environmental sound recovery and downstream tasks. This is perception support, not a locomotion controller or manipulation system.",
+      "hardwareEvidence": "Adapts a pretrained audio separator using automatically selected robot-noise clips. Bipedal and quadrupedal recordings support evaluation of environmental sound recovery and downstream tasks. This is perception support, not a locomotion controller or manipulation system.",
+      "hardwareSource": "https://arxiv.org/abs/2609.07440v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-07T12:49:36Z",
+        "sourceUpdated": "2026-09-07T12:49:36Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control",
+      "authors": [
+        "Ting Huang",
+        "Yue Huang",
+        "Zeyu Zhang",
+        "Shuicheng Yan",
+        "Hao Tang"
+      ],
+      "year": "2026",
+      "arxiv": "2609.06251",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.06251v1",
+      "pdf": "https://arxiv.org/pdf/2609.06251v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "rl",
+        "vision",
+        "long-horizon"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Connects structured language reasoning with embodiment-specific robot controllers through supervised alignment and reinforcement learning. Evaluations include Go2 control and separate G1 mobile manipulation. Humanoid task success must not be attributed to the quadruped.",
+      "hardwareEvidence": "Connects structured language reasoning with embodiment-specific robot controllers through supervised alignment and reinforcement learning. Evaluations include Go2 control and separate G1 mobile manipulation. Humanoid task success must not be attributed to the quadruped.",
+      "hardwareSource": "https://arxiv.org/abs/2609.06251v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-05T20:31:14Z",
+        "sourceUpdated": "2026-09-05T20:31:14Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Continual Field-Adaptive Models (CFAMs) for Post-Deployment Physical AI",
+      "authors": [
+        "Amarjot Singh",
+        "Tanmay R. Pancholi",
+        "Jainam Kothari",
+        "Shrirang Mahajan",
+        "Ketan Bansal",
+        "Zackory Erickson",
+        "Giuseppe Loianno",
+        "Alexandre M. Bayen",
+        "Jeff Schneider",
+        "Vince Nakayama"
+      ],
+      "year": "2026",
+      "arxiv": "2609.04552",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2609.04552v1",
+      "pdf": "https://arxiv.org/pdf/2609.04552v1",
+      "scope": "background",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "transfer",
+        "long-horizon"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Combines a frozen learned system with stored competence updates for bounded post-deployment adaptation. Evaluation spans several separate robot embodiments, including a quadruped. The reported cross-platform improvements do not establish independent-arm quadruped performance.",
+      "hardwareEvidence": "Combines a frozen learned system with stored competence updates for bounded post-deployment adaptation. Evaluation spans several separate robot embodiments, including a quadruped. The reported cross-platform improvements do not establish independent-arm quadruped performance.",
+      "hardwareSource": "https://arxiv.org/abs/2609.04552v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-03T23:15:53Z",
+        "sourceUpdated": "2026-09-03T23:15:53Z",
+        "evidenceDepth": "primary abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "SMaRTAban: a voice-controlled LLM agent for quadruped mobile robotics with integrated vision",
+      "authors": [
+        "Zelenay, Eduard",
+        "Kocúr, Maroš",
+        "Lukáč, Martin",
+        "Duchoň, František",
+        "Marko, Rastislav"
+      ],
+      "year": "2026",
+      "doi": "10.1007/s41315-026-00593-0",
+      "url": "https://link.springer.com/article/10.1007/s41315-026-00593-0",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s41315-026-00593-0.pdf",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "vision",
+        "long-horizon"
+      ],
+      "platforms": [
+        "Artaban"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "September 2026 update"
+      ],
+      "abstract": "Research summary: Integrates speech recognition, a ReAct language agent, on-demand visual interpretation, and interruptible tool execution with the Artaban quadruped. English and Slovak evaluations measure voice understanding, tool-call sequences, and latency. Tool-call accuracy is not a physical mission-success measure.",
+      "hardwareEvidence": "Research summary: Integrates speech recognition, a ReAct language agent, on-demand visual interpretation, and interruptible tool execution with the Artaban quadruped. English and Slovak evaluations measure voice understanding, tool-call sequences, and latency. Tool-call accuracy is not a physical mission-success measure.",
+      "hardwareSource": "https://link.springer.com/article/10.1007/s41315-026-00593-0",
+      "maintenance": {
+        "checkedAt": "2026-09-22",
+        "published": "2026-09-21",
+        "evidenceDepth": "primary abstract and publisher metadata",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    }
+  ]
+}

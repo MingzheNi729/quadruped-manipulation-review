@@ -1,0 +1,362 @@
+[
+  {
+    "arxiv": "2609.24865v1",
+    "title": "Control Synthesis against LTL Specifications with Long-Run Visit Proportion Objectives",
+    "source": "https://arxiv.org/abs/2609.24865v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.24145v1",
+    "title": "MimicAgent: Quadruped Skills via Prompt-to-Trajectory Generation",
+    "source": "https://arxiv.org/abs/2609.24145v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.23976v1",
+    "title": "Anticipatory Robot Goalkeeping via Monotone Optimal Stopping",
+    "source": "https://arxiv.org/abs/2609.23976v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.23483v1",
+    "title": "STRIDER: Stepping-Enabled Multi-Gait Hierarchical 3D Loco-Manipulation Framework for Humanoid Robots",
+    "source": "https://arxiv.org/abs/2609.23483v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.22809v1",
+    "title": "Kinematic Interface for the Wild: Modular Bimanual Loco-Manipulation Capture from 360$^{\\circ}$ Cameras Alone",
+    "source": "https://arxiv.org/abs/2609.22809v1",
+    "decision": "excluded: general capture method without quadruped evaluation"
+  },
+  {
+    "arxiv": "2609.22538v1",
+    "title": "FRAMES: Failure Recovery And Monitoring of Embodied Skills for Humanoid Loco-Manipulation",
+    "source": "https://arxiv.org/abs/2609.22538v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.22073v1",
+    "title": "Duty Factor Predicts Robust Constrained Quadrupedal Locomotion Across Gait Types",
+    "source": "https://arxiv.org/abs/2609.22073v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.21792v1",
+    "title": "AcousticDiffusion: Semantically Conditioned Audio-Guided Diffusion Policy for Search-and-Rescue Assistance",
+    "source": "https://arxiv.org/abs/2609.21792v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.21467v1",
+    "title": "Learning Distance-Conditioned Object Transport for Humanoid Loco-Manipulation from a Single Motion Clip",
+    "source": "https://arxiv.org/abs/2609.21467v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.21400v1",
+    "title": "A Scene Language Model for Open-Vocabulary Scene Mapping",
+    "source": "https://arxiv.org/abs/2609.21400v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.21275v1",
+    "title": "LOInK: Learned Optimal Inverse Kinematics via Structured Neural Surrogate Models",
+    "source": "https://arxiv.org/abs/2609.21275v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.21100v1",
+    "title": "Dynamics-Induced Commitment in Learning-Based Robotic Penalty Kicks",
+    "source": "https://arxiv.org/abs/2609.21100v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.20624v2",
+    "title": "SmellDiffusion: Diffusion-Based Quadruped Navigation with Olfactory Scene Graphs",
+    "source": "https://arxiv.org/abs/2609.20624v2",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.20586v1",
+    "title": "CoRef-GS: Cooperative Referring Gaussian Splatting for Multi-Agent Scene Understanding",
+    "source": "https://arxiv.org/abs/2609.20586v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.20566v1",
+    "title": "OmniMimic: Dynamics-completed Motion Augmentation for Multi-style Omnidirectional Quadruped Locomotion",
+    "source": "https://arxiv.org/abs/2609.20566v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.20330v2",
+    "title": "RoboFind: Multi-Agent Personalized Object Search for People Who Are Blind or Have Low Vision",
+    "source": "https://arxiv.org/abs/2609.20330v2",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.20048v1",
+    "title": "Mechanical Precision Weeding with a Quadruped Robot",
+    "source": "https://arxiv.org/abs/2609.20048v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.20035v1",
+    "title": "DR-MPC: Fast and Feasible Dynamics-Relaxed Model-Predictive Control for Legged Locomotion",
+    "source": "https://arxiv.org/abs/2609.20035v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.19588v1",
+    "title": "Quantifying Mechanical Intelligence in Legged Robots with Information Theory",
+    "source": "https://arxiv.org/abs/2609.19588v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.19510v1",
+    "title": "PIVOT: Perception-aware Independent Viewpoint Online Optimization",
+    "source": "https://arxiv.org/abs/2609.19510v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.19452v1",
+    "title": "GLAMDRING: Gait Learning And Morphology co-Design via Reinforcement LearnING of CPGs",
+    "source": "https://arxiv.org/abs/2609.19452v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.19449v1",
+    "title": "Winning a Won Game: Strict Reach-Avoid-Stay Control Barrier Functions for High-Dimensional Black-Box Systems",
+    "source": "https://arxiv.org/abs/2609.19449v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.19340v1",
+    "title": "ViLoMan: Learning Visual-Proprioceptive Whole-Body Loco-Manipulation Skills for Humanoid Robots",
+    "source": "https://arxiv.org/abs/2609.19340v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.18930v1",
+    "title": "Learning Holistic Whole-Body Loco-Manipulation with a Bipedal Mobile Manipulator",
+    "source": "https://arxiv.org/abs/2609.18930v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.18869v1",
+    "title": "KINO: A Keyframe Interface for VLM Planning and Whole-Body Control in Humanoid Loco-Manipulation",
+    "source": "https://arxiv.org/abs/2609.18869v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.18359v1",
+    "title": "RecMorph: Topology-Guided Spatial Recurrence for Generalized Morphology Control",
+    "source": "https://arxiv.org/abs/2609.18359v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.17946v1",
+    "title": "Feedback-Modulated Harmonic Policies for Quadruped Locomotion",
+    "source": "https://arxiv.org/abs/2609.17946v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.17832v1",
+    "title": "Adaptive-MHE : A Sampling-Based Adaptive MPC for Legged Loco-Manipulation via Moving Horizon Estimation",
+    "source": "https://arxiv.org/abs/2609.17832v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.17430v1",
+    "title": "Hamilton-Jacobi Reachability for Hybrid Systems: Unified Goal-Driven Control with Safety Guarantees",
+    "source": "https://arxiv.org/abs/2609.17430v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.17172v1",
+    "title": "Fingers as Legs: Learning Self-Supported Locomotion and Manipulation with an Anthropomorphic Hand",
+    "source": "https://arxiv.org/abs/2609.17172v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.17628v1",
+    "title": "LEAP: Learning Emergent Active Perception for Quadruped Navigation",
+    "source": "https://arxiv.org/abs/2609.17628v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.16683v1",
+    "title": "Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions",
+    "source": "https://arxiv.org/abs/2609.16683v1",
+    "decision": "excluded: humanoid-only interaction"
+  },
+  {
+    "arxiv": "2609.16644v1",
+    "title": "WholeBodyWAM: Generalizing Pre-trained World-Action Priors to Humanoid Loco-Manipulation via WBC-Grounded Coordination",
+    "source": "https://arxiv.org/abs/2609.16644v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.15362v1",
+    "title": "Understanding User Preferences of a Slope-Aware Variable-Admittance Filter for a Robot Guide Dog",
+    "source": "https://arxiv.org/abs/2609.15362v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.22278v1",
+    "title": "DeViGrasp: Robust Visual Mobile Grasping for Quadruped Manipulators under Degraded Perception",
+    "source": "https://arxiv.org/abs/2609.22278v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.13779v1",
+    "title": "Force-Aware Reinforcement Learning with Hybrid Sensorless Force Estimation for Wheeled-Legged Loco-Manipulation",
+    "source": "https://arxiv.org/abs/2609.13779v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.13015v1",
+    "title": "Global Path Planner with Multi-Model Switching",
+    "source": "https://arxiv.org/abs/2609.13015v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.12749v1",
+    "title": "SCQ: Stabilizing Conservative Q-Learning with Sigmoid-Bounded Entropy",
+    "source": "https://arxiv.org/abs/2609.12749v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.11357v1",
+    "title": "Morphology-Aware Human Motion Retargeting for Wheeled-Humanoid Loco-Manipulation",
+    "source": "https://arxiv.org/abs/2609.11357v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.11225v1",
+    "title": "Harness Robotic OS: A Unified Embodied-Agent Runtime for Closed-Loop Quadruped Inspection",
+    "source": "https://arxiv.org/abs/2609.11225v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.11059v2",
+    "title": "Gait-Dependent Effects on Quadruped Locomotion for Load-Carrying using Passive Mechanism",
+    "source": "https://arxiv.org/abs/2609.11059v2",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.13290v1",
+    "title": "Breaking speed scaling in quadrupedal robots via Huygens' coupled-pendulum dynamics",
+    "source": "https://arxiv.org/abs/2609.13290v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.09918v1",
+    "title": "ViBe: Visual Behavior Adaptation for Perceptive Humanoid Whole-Body Control",
+    "source": "https://arxiv.org/abs/2609.09918v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.13289v1",
+    "title": "Extending the Speed Limit of Quadrupedal Locomotion via Refined Actuator Modeling and Adaptive Command Scheduling",
+    "source": "https://arxiv.org/abs/2609.13289v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.09492v1",
+    "title": "Actuator Dynamics Curricula for Narrow-Viability Tasks in Legged Robot Learning",
+    "source": "https://arxiv.org/abs/2609.09492v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.08853v1",
+    "title": "CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning",
+    "source": "https://arxiv.org/abs/2609.08853v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.07933v1",
+    "title": "SPOT: Spatial Perception-Oriented Long-Horizon Humanoid Teleoperation",
+    "source": "https://arxiv.org/abs/2609.07933v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.07440v1",
+    "title": "Open-Set Ego-Noise Separation for Legged-Robot Audition via Annotation-Free Adaptation and Pretrained-Model Transfer",
+    "source": "https://arxiv.org/abs/2609.07440v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.07111v1",
+    "title": "From LLM-Generated Specifications to Learned Quadruped Locomotion",
+    "source": "https://arxiv.org/abs/2609.07111v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.09217v1",
+    "title": "Design and Attitude Control of an Underwater Quadruped Robot",
+    "source": "https://arxiv.org/abs/2609.09217v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.06251v1",
+    "title": "MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control",
+    "source": "https://arxiv.org/abs/2609.06251v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.05994v1",
+    "title": "GLoRI: Closed-Loop Whole-Body Tracking with Global-Local Reference Interaction for Humanoid Loco-Manipulation",
+    "source": "https://arxiv.org/abs/2609.05994v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.05415v1",
+    "title": "UniMate: One Unified Model to Animate Diverse Skeletons",
+    "source": "https://arxiv.org/abs/2609.05415v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.04552v1",
+    "title": "Continual Field-Adaptive Models (CFAMs) for Post-Deployment Physical AI",
+    "source": "https://arxiv.org/abs/2609.04552v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.03984v1",
+    "title": "MulDP: Multimodal Diffusion Policy for Autonomous Quadruped Parkour Navigation across Complex Terrains",
+    "source": "https://arxiv.org/abs/2609.03984v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.03889v2",
+    "title": "FWBC-VLA: Force-Aware Whole-Body Compensation for Contact-Rich Loco-Manipulation",
+    "source": "https://arxiv.org/abs/2609.03889v2",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.03623v1",
+    "title": "QLAUN: A Research-Oriented, Robust, Agile, Modular, and Affordable Torque-Controlled Quadruped Robot",
+    "source": "https://arxiv.org/abs/2609.03623v1",
+    "decision": "included"
+  },
+  {
+    "arxiv": "2609.01823v1",
+    "title": "Kirin: Animal Motion Generation from In-the-Wild Video",
+    "source": "https://arxiv.org/abs/2609.01823v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.01518v1",
+    "title": "A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots",
+    "source": "https://arxiv.org/abs/2609.01518v1",
+    "decision": "excluded: humanoid/hand/animation scope"
+  },
+  {
+    "arxiv": "2609.00539v3",
+    "title": "Exploring Nonlinear Body Oscillations for Natural Quadruped Gaits",
+    "source": "https://arxiv.org/abs/2609.00539v3",
+    "decision": "included"
+  }
+]

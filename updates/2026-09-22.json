@@ -1,0 +1,102 @@
+{
+  "runDate": "2026-09-22",
+  "completedDate": "2026-09-23",
+  "windowStart": "2026-09-01",
+  "windowEnd": "2026-09-22",
+  "lastSuccessfulSearchThrough": "2026-09-22",
+  "added": 44,
+  "baseRecords": 245,
+  "combinedRecords": 289,
+  "scopeCounts": {
+    "locomotion": 32,
+    "adjacent": 8,
+    "direct": 1,
+    "background": 3
+  },
+  "codeLinks": 4,
+  "projectLinks": 7,
+  "overviewFigures": 4,
+  "reviewCutoffChanged": false,
+  "publicImportEnabled": false,
+  "searchMethods": [
+    "arXiv Atom API: (quadruped OR quadrupedal OR loco-manipulation OR legged manipulation) with submittedDate 20260901..20260922; 60 records returned and screened",
+    "Web discovery: September 2026 quadruped locomotion, manipulation, WBC, MPC, RL, imitation, perception, contact and surveys",
+    "Publisher sources: IEEE Xplore, Springer, MDPI, ScienceDirect; issue dates not assumed to be first publication dates",
+    "Awesome-Quadruped-with-Manipulator and awesome-loco-manipulation checked for discovery only",
+    "Versioned arXiv abstracts and selected full HTML, author project sites, and GitHub contents/license checks"
+  ],
+  "sourceURLs": [
+    "https://github.com/KolaKivy/Awesome-Quadruped-with-Manipulator",
+    "https://github.com/aCodeDog/awesome-loco-manipulation",
+    "https://link.springer.com/article/10.1007/s41315-026-00593-0"
+  ],
+  "pending": [
+    {
+      "title": "Enhancing Sim-to-Real Transfer for a High-Gear-Ratio Quadruped Robot via Extended Actuator Dynamics Identification",
+      "source": "https://www.mdpi.com/2075-1702/14/9/1031",
+      "reason": "Publisher returned HTTP 403; metadata and content not sufficiently verified. Carry forward to next run."
+    }
+  ],
+  "limitations": [
+    "Search coverage is not a claim of exhaustive indexing. Primary abstracts are distinguished from targeted full-text checks.",
+    "Unknown robot and arm models remain empty. Promised code releases are not marked available.",
+    "New overlay records retain the existing conservative unverified-import runtime label; detailed source checks are stored in maintenance metadata.",
+    "CAD repository BSD-3-Clause license verified; existing overlay runtime conservatively displays public code rather than verified open source.",
+    "No new in-scope survey was verified in this window.",
+    "No local PDF library or manuscript edits are included."
+  ],
+  "addedIDs": [
+    "IMPORT812B05C402F6ECAE",
+    "IMPORTA3E93A915C31FC6A",
+    "IMPORTF43D98A333E27269",
+    "IMPORT0DC617A3423795A6",
+    "IMPORT0DB524A34229388A",
+    "IMPORTC6577832959A3201",
+    "IMPORTBD3DBB329052BB79",
+    "IMPORTAB006D3285BBC4A8",
+    "IMPORTB439FF916526B0A9",
+    "IMPORTEE602B53BC4E54F1",
+    "IMPORT4CEC9C650B433480",
+    "IMPORT82BC7DC6F0AE0B9D",
+    "IMPORT724EEB83ADEC08F6",
+    "IMPORT4CA29D305EA781CE",
+    "IMPORT84965283B88B7EC7",
+    "IMPORTFD9B0C51428B8F50",
+    "IMPORT06B1425147CFEA9C",
+    "IMPORTAFFE1A5116AEB5F6",
+    "IMPORTF145353948B9A6B3",
+    "IMPORT338080C3D70E8F2F",
+    "IMPORT0AF52C9A231CF61F",
+    "IMPORTD98E32ABB1609E39",
+    "IMPORTD0C61FABAC5E9FB7",
+    "IMPORTBEAACCABA1E486CD",
+    "IMPORTA509B8AB9379D480",
+    "IMPORTD959ADA3246578FE",
+    "IMPORTF44428A333E7D2C7",
+    "IMPORT04987AA33CDFAC74",
+    "IMPORT61F786A737B204A5",
+    "IMPORT620F78A737C67EBC",
+    "IMPORT5AC0E3A73405728D",
+    "IMPORT5ABD54A7340249B9",
+    "IMPORTF4A7D3B0176D234C",
+    "IMPORT2A4C41BA89CFA9BC",
+    "IMPORTD97DC6444A7BB1BB",
+    "IMPORTF768E053C1874AAE",
+    "IMPORT70D42F5C93263B17",
+    "IMPORT3AD14A6500C91D49",
+    "IMPORT097A2B53CBF9017B",
+    "IMPORT2604627AF6604560",
+    "IMPORT77E0E7307720D6AB",
+    "IMPORT8EC17E27667E648E",
+    "IMPORTB70CB6181779F434",
+    "IMPORT87CF6A3FA6EB0E46"
+  ],
+  "validation": [
+    "Existing import normalizer: 44 accepted, zero errors, zero duplicates against 245 base entries",
+    "Headless browser: 289 entries; search, detail dialog, saved paper, CSV and ZIP download passed; no page errors",
+    "No public Import papers control or importer initialization",
+    "DeViGrasp overview image loaded in browser",
+    "ZIP CRC and all five reading-pack members verified; selected metadata and version correct",
+    "Static hero and resource CSV synchronized; review.json and base data.json unchanged"
+  ]
+}
