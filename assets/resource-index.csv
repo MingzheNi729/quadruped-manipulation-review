@@ -288,3 +288,22 @@ IMPORT77E0E7307720D6AB,Open-Set Ego-Noise Separation for Legged-Robot Audition v
 IMPORT8EC17E27667E648E,MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control,locomotion,,,,,primary_sources_checked_2026-09-22; library_addition_not_manuscript_citation
 IMPORTB70CB6181779F434,Continual Field-Adaptive Models (CFAMs) for Post-Deployment Physical AI,background,,,,,primary_sources_checked_2026-09-22; library_addition_not_manuscript_citation
 IMPORT87CF6A3FA6EB0E46,SMaRTAban: a voice-controlled LLM agent for quadruped mobile robotics with integrated vision,locomotion,,,,,primary_sources_checked_2026-09-22; library_addition_not_manuscript_citation
+IMPORT66BDFC1E9CEB6E62,ReCo: Response-Consistent Locomotion with Policy-Aware MPC for Legged Manipulation,direct,,,,https://arxiv.org/html/2610.01612v1/fig2-1_cropped.png,figure_verified
+IMPORT8BBC2B305C0E2B84,Robust Nonprehensile Object Transport with Quadruped Robots,adjacent,,,,,source_verified
+IMPORTAB41134D27981D20,Teaching a Robot Dog New Tricks: Diverse Quadruped Skills via Combined Reinforcement and Imitation Learning with Adversarial Task Selection,locomotion,,,,,source_verified
+IMPORTF25A21B7CE0855B1,SOMA: Stack-of-Objects Manipulation using a Quadruped Robot,adjacent,,,,,source_verified
+IMPORT453E47CFF02BD7A4,Reinforcement Learning Based Multi-Terrain Adaptive Whole-Body Control for a Quadruped Manipulator,direct,,,,https://arxiv.org/html/2610.23548v1/figures/teaser.jpg,figure_verified
+IMPORT6E93E29704469C53,Solving a Giant Rubik's Cube with a Quadruped Robot,adjacent,,,https://leggedrobotics.github.io/rubik-skills/,,project_verified
+IMPORT459F927F79053108,Online Learning of Heterogeneous Locomotion Dynamics under Reinforcement Learning Policies for Precise Loco-Manipulation,direct,,,,,source_verified
+IMPORTA58ACB063CF3F767,Around the World: Unified Learned Locomotion on a 270 g Continuous-Rotation Quadruped,locomotion,,,https://submissionreview.github.io/around-the-world/,,project_verified
+IMPORTCFE2D1AAD75F7142,ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation,direct,,,https://agentic-quad-elevate.github.io/public/,,project_verified
+IMPORT93E0F368A5B15192,SCRUB: Contact-Based Surface-Frame Estimation for Force-Motion Control with an Armless Quadruped,adjacent,,,,,source_verified
+IMPORTF56792BA526C2074,A Trainable CPG Framework for Quadruped Locomotion,locomotion,,,,,source_verified
+IMPORT65C13EE9CA5161F1,FutureRay: Control-Aligned Future Range for Agile Quadruped Navigation,locomotion,,,,,source_verified
+IMPORT779C9E97097F9DF5,Learning Structured Locomotion References for Optimization-Based Whole-Body Control,locomotion,,,,,source_verified
+IMPORT8E8A0078C8B64E3C,LLM-guided Planar Loco-Manipulation for Quadruped Robots,adjacent,,,https://anonymousprojects-dev.github.io/LLM-guided-LocoManipulation-Quadrupeds/,,project_verified
+IMPORTCFF4EAE4163EF41C,Learning optimal gaits and styles for terrain-adaptive quadruped locomotion,locomotion,,,https://guillaume10.github.io/terrain-gaits/,,project_verified
+IMPORT95D0A0D89CCBDEE4,Autonomous Industrial Inspection with Quadruped Robots: A Systematic Literature Review,survey,,,,,source_verified
+IMPORT4899201D1DAF3279,QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains,direct,,,,,source_verified
+IMPORTEB44AC7F43CD0842,LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion,locomotion,,,,,source_verified
+IMPORTBF807019F5EE09E9,Enhancing Sim-to-Real Transfer for a High-Gear-Ratio Quadruped Robot via Extended Actuator Dynamics Identification,locomotion,,,,,source_verified

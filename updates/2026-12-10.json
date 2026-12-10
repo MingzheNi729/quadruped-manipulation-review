@@ -1,0 +1,341 @@
+{
+  "runDate": "2026-12-10",
+  "completedDate": "2026-12-10",
+  "windowStart": "2026-09-16",
+  "windowEnd": "2026-12-10",
+  "lastSuccessfulSearchThrough": "2026-12-10",
+  "added": 19,
+  "baseRecords": 245,
+  "customRecords": 63,
+  "combinedRecords": 308,
+  "scopeCountsAdded": {
+    "direct": 5,
+    "adjacent": 5,
+    "locomotion": 8,
+    "survey": 1
+  },
+  "resourcesAdded": {
+    "codeLinks": 0,
+    "verifiedOpenSourceLicenses": 0,
+    "projectHomepages": 5,
+    "overviewFigures": 2
+  },
+  "reviewCutoffChanged": false,
+  "publicImportEnabled": false,
+  "searchMethods": [
+    "Screened arXiv cs.RO records and keyword searches for quadruped, quadrupedal, legged manipulation, loco-manipulation, locomotion, whole-body control, MPC, reinforcement learning, imitation, perception, contact and survey terms from 2026-09-16 through 2026-12-10.",
+    "Checked arXiv abstracts and selected experimental HTML for metadata, method, robot/arm model, hardware setting and figure provenance.",
+    "Checked publisher metadata for recent formal publications and systematic reviews; checked author project pages for linked resources.",
+    "Checked Awesome-Quadruped-with-Manipulator and awesome-loco-manipulation lists for discovery only; did not treat list entries as evidence.",
+    "Deduplicated against the existing base and overlay by DOI, version-independent arXiv identifier, normalized title and record identity using the production import parser."
+  ],
+  "sourceURLs": [
+    "https://github.com/KolaKivy/Awesome-Quadruped-with-Manipulator",
+    "https://github.com/aCodeDog/awesome-loco-manipulation",
+    "https://arxiv.org/abs/2610.01612",
+    "https://arxiv.org/abs/2610.07245",
+    "https://arxiv.org/abs/2610.10601",
+    "https://arxiv.org/abs/2610.20968",
+    "https://arxiv.org/abs/2610.23548",
+    "https://arxiv.org/abs/2610.24610",
+    "https://arxiv.org/abs/2610.41892",
+    "https://arxiv.org/abs/2610.02728",
+    "https://arxiv.org/abs/2610.38388",
+    "https://arxiv.org/abs/2611.06649",
+    "https://arxiv.org/abs/2610.36537",
+    "https://arxiv.org/abs/2609.32158",
+    "https://arxiv.org/abs/2610.24779",
+    "https://arxiv.org/abs/2610.40248",
+    "https://arxiv.org/abs/2611.25958",
+    "https://arxiv.org/abs/2612.04860",
+    "https://arxiv.org/abs/2612.08572",
+    "https://www.mdpi.com/2075-1702/14/9/1031",
+    "https://www.mdpi.com/2218-6581/15/10/204"
+  ],
+  "addedIDs": [
+    "IMPORT66BDFC1E9CEB6E62",
+    "IMPORT8BBC2B305C0E2B84",
+    "IMPORTAB41134D27981D20",
+    "IMPORTF25A21B7CE0855B1",
+    "IMPORT453E47CFF02BD7A4",
+    "IMPORT6E93E29704469C53",
+    "IMPORT459F927F79053108",
+    "IMPORTA58ACB063CF3F767",
+    "IMPORTCFE2D1AAD75F7142",
+    "IMPORT93E0F368A5B15192",
+    "IMPORTF56792BA526C2074",
+    "IMPORT65C13EE9CA5161F1",
+    "IMPORT779C9E97097F9DF5",
+    "IMPORT8E8A0078C8B64E3C",
+    "IMPORTCFF4EAE4163EF41C",
+    "IMPORT95D0A0D89CCBDEE4",
+    "IMPORT4899201D1DAF3279",
+    "IMPORTEB44AC7F43CD0842",
+    "IMPORTBF807019F5EE09E9"
+  ],
+  "changes": [
+    {
+      "arxiv": "2610.01612",
+      "scope": "direct",
+      "methods": [
+        "response-shaped RL",
+        "policy-aware MPC"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [
+        "ARX X5"
+      ],
+      "resources": [
+        "overview figure"
+      ]
+    },
+    {
+      "arxiv": "2610.07245",
+      "scope": "adjacent",
+      "methods": [
+        "uncertainty-aware trajectory optimization",
+        "coupled MPC",
+        "whole-body QP"
+      ]
+    },
+    {
+      "arxiv": "2610.10601",
+      "scope": "locomotion",
+      "methods": [
+        "reinforcement learning",
+        "imitation",
+        "adversarial task selection"
+      ],
+      "platforms": [
+        "Unitree B1"
+      ]
+    },
+    {
+      "arxiv": "2610.20968",
+      "scope": "adjacent",
+      "methods": [
+        "hierarchical RL",
+        "whole-body nonprehensile manipulation"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ]
+    },
+    {
+      "arxiv": "2610.23548",
+      "scope": "direct",
+      "methods": [
+        "task-prioritized learned whole-body control"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ],
+      "arms": [
+        "custom 6-DoF Lite Arm, 1.5 kg"
+      ],
+      "resources": [
+        "overview figure"
+      ]
+    },
+    {
+      "arxiv": "2610.24610",
+      "scope": "adjacent",
+      "methods": [
+        "RGB-D perception",
+        "learned foot manipulation",
+        "policy distillation"
+      ],
+      "platforms": [
+        "ANYmal-D"
+      ],
+      "resources": [
+        "project homepage"
+      ]
+    },
+    {
+      "arxiv": "2610.41892",
+      "scope": "direct",
+      "methods": [
+        "online heterogeneous dynamics learning",
+        "MPC"
+      ],
+      "platforms": [
+        "M1 wheeled quadruped"
+      ],
+      "arms": [
+        "Kinova Gen2"
+      ]
+    },
+    {
+      "arxiv": "2610.02728",
+      "scope": "locomotion",
+      "methods": [
+        "posture-conditioned RL"
+      ],
+      "platforms": [
+        "MiNI-Q, 270 g"
+      ],
+      "resources": [
+        "project homepage"
+      ]
+    },
+    {
+      "arxiv": "2610.38388",
+      "scope": "direct",
+      "methods": [
+        "agent-assisted RL controller acquisition",
+        "whole-body skill composition"
+      ],
+      "resources": [
+        "project homepage"
+      ]
+    },
+    {
+      "arxiv": "2611.06649",
+      "scope": "adjacent",
+      "methods": [
+        "contact-based surface estimation",
+        "predictive force-motion control"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ]
+    },
+    {
+      "arxiv": "2610.36537",
+      "scope": "locomotion",
+      "methods": [
+        "CPG-ENN",
+        "gait-transition policy"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ]
+    },
+    {
+      "arxiv": "2609.32158",
+      "scope": "locomotion",
+      "methods": [
+        "future-range prediction",
+        "depth-based obstacle avoidance"
+      ]
+    },
+    {
+      "arxiv": "2610.24779",
+      "scope": "locomotion",
+      "methods": [
+        "learned locomotion references",
+        "optimization-based WBC"
+      ],
+      "setting": "simulation"
+    },
+    {
+      "arxiv": "2610.40248",
+      "scope": "adjacent",
+      "methods": [
+        "language-conditioned planning",
+        "whole-body planar pushing RL"
+      ],
+      "resources": [
+        "project homepage"
+      ]
+    },
+    {
+      "arxiv": "2611.25958",
+      "scope": "locomotion",
+      "methods": [
+        "RL",
+        "oscillator networks",
+        "terrain-adaptive gait selection"
+      ],
+      "resources": [
+        "project homepage"
+      ]
+    },
+    {
+      "doi": "10.3390/robotics15100204",
+      "scope": "survey",
+      "methods": [
+        "PRISMA systematic literature review",
+        "quadruped industrial inspection"
+      ]
+    },
+    {
+      "arxiv": "2612.04860",
+      "scope": "direct",
+      "methods": [
+        "end-to-end learned whole-body control",
+        "latent belief mixing"
+      ]
+    },
+    {
+      "arxiv": "2612.08572",
+      "scope": "locomotion",
+      "methods": [
+        "learned world model",
+        "unrolled BPTT",
+        "natural-gait prior"
+      ],
+      "platforms": [
+        "Qua"
+      ]
+    },
+    {
+      "doi": "10.3390/machines14091031",
+      "scope": "locomotion",
+      "methods": [
+        "extended actuator system identification",
+        "Stribeck friction model",
+        "RL sim-to-real transfer"
+      ],
+      "platforms": [],
+      "setting": "55 kg unnamed quadruped; physical tests"
+    }
+  ],
+  "skippedOrExcluded": [
+    {
+      "title": "From Policy Actions to Whole-Body Dynamics: A Unified Projection-Based Framework for Versatile Legged Loco-Manipulation",
+      "source": "https://ieeexplore.ieee.org/abstract/document/11692614/",
+      "reason": "Publisher date is 2026-09-16, before the previous successful search cutoff of 2026-09-22; retained as an audit note rather than backdated into this window."
+    },
+    {
+      "title": "A Time-of-Flight Perception and Footstep Planning study for ANYmal",
+      "source": "https://arxiv.org/abs/2609.31008",
+      "reason": "The linked journal version predates the previous search cutoff; the arXiv record appeared later, but the primary title/venue record needs a dedicated reconciliation before adding a second representation."
+    },
+    {
+      "title": "Feedback-Modulated Harmonic Policies for Quadruped Locomotion",
+      "source": "https://arxiv.org/abs/2609.17946",
+      "reason": "Already present in the existing overlay; duplicate excluded."
+    },
+    {
+      "title": "Reference-Free Sampling-Based MPC",
+      "source": "https://arxiv.org/abs/2511.19204",
+      "reason": "Publication acceptance predates this update window; not treated as a newly published work."
+    }
+  ],
+  "limitations": [
+    "Search coverage is targeted rather than exhaustive; sources are recorded for reproducibility. One previously pending publisher source was resolved and backfilled.",
+    "Robot or arm models remain blank when not named in a paper or author source; no specific platform was inferred from a project image.",
+    "No newly checked paper-linked code repository provided clear license evidence. No new code link or open-source claim was added.",
+    "Five author project pages and two primary-source overview figures were verified.",
+    "Database additions are library-only and do not imply that these papers are cited in the review manuscript.",
+    "No local PDF library, review manuscript, or review cutoff was changed."
+  ],
+  "validation": [
+    "Production parser accepted all 19 additions with zero parsing errors or warnings; all were classified as new against the base and prior custom overlay.",
+    "Stable record IDs were generated by the site importer; all 245 base records and prior 44 custom records were preserved.",
+    "Resource index lists all 308 records across base and custom collections.",
+    "Site search, detail view and bibliography export are scheduled for browser verification after deployment."
+  ],
+  "recheckedPendingSources": [
+    {
+      "title": "Enhancing Sim-to-Real Transfer for a High-Gear-Ratio Quadruped Robot via Extended Actuator Dynamics Identification",
+      "source": "https://www.mdpi.com/2075-1702/14/9/1031",
+      "published": "2026-09-09",
+      "result": "Publisher full text is now accessible; verified author list, method, 55 kg hardware validation, terrain tests, and DOI. Added as a carried-forward pending-source resolution, not counted as a new publication after 2026-09-22."
+    }
+  ]
+}
