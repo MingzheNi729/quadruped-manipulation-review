@@ -3163,6 +3163,1000 @@
       },
       "bib": "@misc{IMPORTBF807019F5EE09E9,\n  title = {Enhancing Sim-to-Real Transfer for a High-Gear-Ratio Quadruped Robot via Extended Actuator Dynamics Identification},\n  author = {Hansol Kang and Hyunyong Lee and Jiman Park and Seongwon Nam and Yeongwoo Son and Bumsu Yi and Jaeyoung Oh and Hyeonwoo Yu and Hyouk Ryeol Choi},\n  year = {2026},\n  doi = {10.3390/machines14091031},\n  url = {https://www.mdpi.com/2075-1702/14/9/1031}\n}",
       "search": "enhancingsimtorealtransferforahighgearratioquadrupedrobotviaextendedactuatordynamicsidentificationhansolkanghyunyongleejimanparkseongwonnamyeongwoosonbumsuyijaeyoungohhyeonwooyuhyoukryeolchoi"
+    },
+    {
+      "title": "Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding",
+      "authors": [
+        "Yue Wang",
+        "Yanran Xu",
+        "Wenbo Wu",
+        "Zhaoxing Li",
+        "Klaus-Peter Zauner"
+      ],
+      "year": "2026",
+      "arxiv": "2612.16946",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.16946v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "contact",
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: A learned policy schedules stiffness and damping online for a three-degree-of-freedom compliant spine while leaving the gait generator and leg controller unchanged. The paper reports faster bounding in simulation and hardware; the robot model is not named in the abstract.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Informing the Base Policy with Manipulator State for Coordinated Quadrupedal Loco-Manipulation",
+      "authors": [
+        "Siyuan Li",
+        "Qinqin Xiao",
+        "Zhiyong Lu",
+        "Xingyu Dai",
+        "Peng Liu"
+      ],
+      "year": "2026",
+      "arxiv": "2612.16279",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.16279v1",
+      "scope": "direct",
+      "topics": [
+        "learning",
+        "control"
+      ],
+      "subtopics": [
+        "rl",
+        "wbc",
+        "long-horizon"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Adds a compact arm-to-base message describing remaining end-effector displacement and arm manipulability, plus a graded manipulability reward, to improve coordination in a hierarchical quadruped-manipulation policy. Reports real-world validation and a 17.68% average grasp-success improvement when replacing the base policy in DQ-Net; platform and arm model are unspecified.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies",
+      "authors": [
+        "Yifan Liu",
+        "Fangyi Dai",
+        "Shiyuan Wang",
+        "Jiacai Wang",
+        "Changxin Huang",
+        "Yang Cong"
+      ],
+      "year": "2026",
+      "arxiv": "2612.14899",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.14899v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "control"
+      ],
+      "subtopics": [
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Combines a terrain encoder, transformer world model, contact-constrained local correction, PPO and teacher-student training to reduce simulator interaction needs. The real-world policy trained with four million simulated interactions outperforms a PPO baseline trained with 200 million; robot model is not stated in the abstract.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation",
+      "authors": [
+        "Yumu Wang"
+      ],
+      "year": "2026",
+      "arxiv": "2612.13137",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.13137v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree AS2"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Introduces structured off-policy action-chunk adaptation under execution constraints for fast quadruped locomotion adjustment from only a few episodes. Evaluation uses a simulated Unitree AS2 in Isaac Sim across terrain and payload shifts.",
+      "hardwareEvidence": "Introduces structured off-policy action-chunk adaptation under execution constraints for fast quadruped locomotion adjustment from only a few episodes. Evaluation uses a simulated Unitree AS2 in Isaac Sim across terrain and payload shifts.",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots",
+      "authors": [
+        "Shichao Zhou",
+        "Yulin Wang"
+      ],
+      "year": "2026",
+      "arxiv": "2612.11864",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.11864v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "wbc",
+        "trajectory",
+        "imitation",
+        "agility"
+      ],
+      "platforms": [
+        "ZW1"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Links SE(3) whole-body trajectory optimization, full-body dynamics correction and differentiable world-model imitation. One MuJoCo rigid-body ZW1 model supports eight command-adjustable and three composite skills; no physical validation is reported.",
+      "hardwareEvidence": "Links SE(3) whole-body trajectory optimization, full-body dynamics correction and differentiable world-model imitation. One MuJoCo rigid-body ZW1 model supports eight command-adjustable and three composite skills; no physical validation is reported.",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
+      "authors": [
+        "Andrew Ting Yan Li",
+        "Zhelin Yang",
+        "Quentin Rouxel",
+        "Fei Chen"
+      ],
+      "year": "2026",
+      "arxiv": "2612.06980",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.06980v1",
+      "scope": "direct",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "imitation",
+        "long-horizon"
+      ],
+      "platforms": [
+        "Unitree B1"
+      ],
+      "arms": [
+        "Unitree Z1"
+      ],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Uses a vision-language model to segment a human task video into stages and generate checked rewards, then sequentially trains skills while preserving earlier capabilities. Evaluated on a B1Z1 quadruped manipulator and two other embodiments; quadruped tasks include grasping, drawer opening and carry-and-place.",
+      "hardwareEvidence": "Uses a vision-language model to segment a human task video into stages and generate checked rewards, then sequentially trains skills while preserving earlier capabilities. Evaluated on a B1Z1 quadruped manipulator and two other embodiments; quadruped tasks include grasping, drawer opening and carry-and-place.",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "authors": [
+        "Noam Smilovich",
+        "Daniel Polani",
+        "Stas Tiomkin"
+      ],
+      "year": "2026",
+      "arxiv": "2612.17195",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.17195v1",
+      "scope": "adjacent",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "hybrid",
+        "contact"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Addresses policy-gradient bias at discontinuous contact transitions using saltation-matrix corrections in a model-based reinforcement-learning setting. Evaluation includes simulated Unitree Go1 locomotion; relevant as a contact-dynamics method adjacent to quadruped control.",
+      "hardwareEvidence": "Addresses policy-gradient bias at discontinuous contact transitions using saltation-matrix corrections in a model-based reinforcement-learning setting. Evaluation includes simulated Unitree Go1 locomotion; relevant as a contact-dynamics method adjacent to quadruped control.",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://mbrl-through-hybrid-transitions.netlify.app/",
+            "label": "Project homepage"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Design and Analysis of a Bioinspired Quadrupedal Crawling Robot With a Movable Trunk",
+      "authors": [
+        "Jingkun Guo",
+        "Hao Wu",
+        "Yushuai Zhang",
+        "Shijie Dai",
+        "Ruiqin Wang"
+      ],
+      "year": "2026",
+      "arxiv": "",
+      "version": "",
+      "doi": "10.1002/jomd.70037",
+      "url": "https://doi.org/10.1002/jomd.70037",
+      "pdf": "",
+      "scope": "locomotion",
+      "topics": [
+        "systems",
+        "control"
+      ],
+      "subtopics": [
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Design and analysis of a bioinspired quadrupedal crawling robot with a movable trunk. Publisher metadata dates the article to 15 December 2026; detailed platform specifications and experiment setting were not verified in the accessible publisher record.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Failure Diagnosis and Action–Perception Alignment for Limited-FoV Depth Navigation of Quadruped Robots",
+      "authors": [
+        "Ji Hun Jeon",
+        "Yusun Ahn",
+        "Junseok Boo",
+        "Kang Bok Lee",
+        "Chan Gook Park"
+      ],
+      "year": "2026",
+      "arxiv": "",
+      "version": "",
+      "doi": "10.1007/s12555-026-00236-x",
+      "url": "https://doi.org/10.1007/s12555-026-00236-x",
+      "pdf": "",
+      "scope": "locomotion",
+      "topics": [
+        "systems",
+        "learning"
+      ],
+      "subtopics": [
+        "vision",
+        "perceptive-locomotion",
+        "rl"
+      ],
+      "platforms": [
+        "ANYmal-C"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Studies limited forward-depth sensing for point-goal quadruped navigation and diagnoses collisions outside the camera field of view. Isaac Lab hierarchical reinforcement-learning experiments on ANYmal-C show that aligning the high-level action space with the sensor view improves success; simulation only.",
+      "hardwareEvidence": "Studies limited forward-depth sensing for point-goal quadruped navigation and diagnoses collisions outside the camera field of view. Isaac Lab hierarchical reinforcement-learning experiments on ANYmal-C show that aligning the high-level action space with the sensor view improves success; simulation only.",
+      "hardwareSource": "https://doi.org/10.1007/s12555-026-00236-x",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "A Two-Dimensional PDR Method for Quadruped Robots Based on Same-Side Dual-Foot Quaternion Constraints and Dual-LSTM Temporal Modelling",
+      "authors": [
+        "Chao Xue",
+        "Zhikuan Hou",
+        "Tian Hang",
+        "Shuai Chen",
+        "Changhui Jiang",
+        "Haifeng Li"
+      ],
+      "year": "2026",
+      "arxiv": "",
+      "version": "",
+      "doi": "10.3390/s26247760",
+      "url": "https://doi.org/10.3390/s26247760",
+      "pdf": "",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "vision",
+        "evaluation"
+      ],
+      "platforms": [
+        "Xiaomi CyberDog"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Uses same-side front and rear foot IMU quaternion constraints for a heading prior, with dual LSTM branches correcting heading increments and estimating step distance. A real-world 295.745 m CyberDog route was tested online on a Jetson Xavier NX.",
+      "hardwareEvidence": "Research summary: Uses same-side front and rear foot IMU quaternion constraints for a heading prior, with dual LSTM branches correcting heading increments and estimating step distance. A real-world 295.745 m CyberDog route was tested online on a Jetson Xavier NX.",
+      "hardwareSource": "https://www.mdpi.com/1424-8220/26/24/7760",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Task-Constrained Visibility-Guided Hierarchical Search for Post-Navigation Local Observation Recovery in Quadruped Robot Inspection",
+      "authors": [
+        "Yang Shi",
+        "Xiangyu Kong",
+        "Weimin Zhang",
+        "Jiongjiong Cai",
+        "Hui Wen"
+      ],
+      "year": "2026",
+      "arxiv": "",
+      "version": "",
+      "doi": "10.3390/act15120652",
+      "url": "https://doi.org/10.3390/act15120652",
+      "pdf": "",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "vision",
+        "scene"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Presents visibility-guided hierarchical search for recovering local observations after navigation in quadruped robot inspection. Record is retained as perception and inspection coverage; robot model and physical validation were not confirmed from the accessible publisher page.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Energy-aware learning for legged robotics: a review",
+      "authors": [
+        "Emanuele Cuzzocrea",
+        "Pierluigi Arpenti",
+        "Damiano Gasperini",
+        "Arturo Laurenzi",
+        "Nikos Tsagarakis"
+      ],
+      "year": "2026",
+      "arxiv": "",
+      "version": "",
+      "doi": "10.3389/frobt.2026.2014471",
+      "url": "https://doi.org/10.3389/frobt.2026.2014471",
+      "pdf": "",
+      "scope": "survey",
+      "topics": [
+        "surveys",
+        "learning"
+      ],
+      "subtopics": [
+        "survey",
+        "rl"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Mini-review of energy-aware learning for legged robotics, connecting energetic principles with physics-based control and learning. It surveys metrics, stability and robustness guarantees, and system integration challenges; relevant to quadruped locomotion background.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion",
+      "authors": [
+        "Shengqian Chen",
+        "Zijie Zhao",
+        "Jifan Liu",
+        "Xiaoxu Wang",
+        "En Wang",
+        "Zhonghong Ye",
+        "Yuanheng Zhu",
+        "Dongbin Zhao",
+        "Guoxiong Wu",
+        "Chenfei Wang",
+        "Yifei Zhan"
+      ],
+      "year": "2026",
+      "arxiv": "2612.23745",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.23745v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "rl",
+        "vision",
+        "perceptive-locomotion",
+        "transfer"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Fuses proprioception with a learned visual-trust estimate that masks unreliable depth regions, then deploys a student policy on a wheeled quadruped in laboratory and outdoor parkour. The abstract does not identify the platform model; accepted at AAAI 2027.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "See2Push: Distilling Privileged Policies into Point-Cloud Policies for Non-Prehensile Loco-Manipulation",
+      "authors": [
+        "Minghao Zou",
+        "Xun Tu",
+        "Karthik Desingh"
+      ],
+      "year": "2026",
+      "arxiv": "2612.23528",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.23528v1",
+      "scope": "direct",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "rl",
+        "imitation",
+        "contact",
+        "vision"
+      ],
+      "platforms": [
+        "Boston Dynamics Spot"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Trains a privileged reinforcement-learning teacher with contact resets, then distills it into an egocentric point-cloud student using onboard depth observations and latent-object supervision. Evaluated in simulation on Spot equipped with an arm; arm model not named.",
+      "hardwareEvidence": "Trains a privileged reinforcement-learning teacher with contact resets, then distills it into an egocentric point-cloud student using onboard depth observations and latent-object supervision. Evaluated in simulation on Spot equipped with an arm; arm model not named.",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://rpm-lab-umn.github.io/",
+            "label": "Project homepage"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
+      "authors": [
+        "Yunpeng Wang",
+        "Zhuorui Yao",
+        "Zhongze Wu",
+        "Hongyan Xu",
+        "Yichao Cao",
+        "Keke Huang",
+        "Shan You",
+        "Xiu Su"
+      ],
+      "year": "2026",
+      "arxiv": "2612.21441",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.21441v1",
+      "scope": "direct",
+      "topics": [
+        "learning",
+        "control"
+      ],
+      "subtopics": [
+        "wbc",
+        "rl",
+        "vision",
+        "long-horizon",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Coordinates locomotion and arm experts through shared terrain perception, semantic context and synchronized action generation; terrain-curriculum reinforcement learning supports task execution. Introduces QuadArmBench with 86 simulated and physical tasks across eight embodiments and reports 80% success across three physical tasks; specific hardware models are not enumerated in the abstract.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments",
+      "authors": [
+        "Zhe Chen",
+        "Han Zheng",
+        "Yifan Zhang",
+        "Yudong Huang",
+        "Ming Yang",
+        "Tong Qin"
+      ],
+      "year": "2026",
+      "arxiv": "2612.20830",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.20830v1",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "scene",
+        "vision",
+        "perceptive-locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Combines geometry, traversability and reachability in a voxel map, then uses dual-source frontiers and working-band scheduling to explore unknown terrain across elevations. Evaluated in simulation and real-world search-and-rescue experiments; robot model unspecified.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://zhechen003.github.io/Quad-Explorer/",
+            "label": "Project homepage"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "TrickDog: Learning Quadrupedal Skateboarding Tricks via Interaction-Gated Reference Progress",
+      "authors": [
+        "Kyungeon Byeon",
+        "Jinhwan Huhr",
+        "Yoonsang Lee"
+      ],
+      "year": "2026",
+      "arxiv": "2612.20170",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.20170v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "imitation",
+        "agility"
+      ],
+      "platforms": [
+        "Unitree A1"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Combines reference-motion imitation with an interaction-gated progress signal to learn skateboard tricks on a Unitree A1 quadruped. The method uses contact interaction to regulate progression through a reference sequence.",
+      "hardwareEvidence": "Combines reference-motion imitation with an interaction-gated progress signal to learn skateboard tricks on a Unitree A1 quadruped. The method uses contact interaction to regulate progression through a reference sequence.",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery",
+      "authors": [
+        "Shrish Choudhary"
+      ],
+      "year": "2026",
+      "arxiv": "2612.19599",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.19599v1",
+      "scope": "adjacent",
+      "topics": [
+        "learning",
+        "control"
+      ],
+      "subtopics": [
+        "contact",
+        "evaluation"
+      ],
+      "platforms": [
+        "ANYmal"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Studies how quadruped team size and contact choices affect cooperative object delivery in simulation. ANYmal agents push objects; three robots improve delivery over two while adding a fourth reduces it, highlighting coordination and contact allocation effects.",
+      "hardwareEvidence": "Studies how quadruped team size and contact choices affect cooperative object delivery in simulation. ANYmal agents push objects; three robots improve delivery over two while adding a fourth reduces it, highlighting coordination and contact allocation effects.",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain",
+      "authors": [
+        "Yuanjie Lu",
+        "Dongqi Han",
+        "Zhenyu Hou",
+        "Dongsheng Li",
+        "Chengzhi Mao",
+        "Xuesu Xiao"
+      ],
+      "year": "2026",
+      "arxiv": "2612.19473",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.19473v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "systems"
+      ],
+      "subtopics": [
+        "vision",
+        "perceptive-locomotion",
+        "transfer"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Learns a terrain-conditioned whole-body abstraction that predicts base pose and joints, reconstructs robot geometry, and focuses collision checks on high-risk body parts. A hypernetwork adapts abstractions to new locomotion policies; tested in simulation and on a Unitree Go2.",
+      "hardwareEvidence": "Learns a terrain-conditioned whole-body abstraction that predicts base pose and joints, reconstructs robot geometry, and focuses collision checks on high-risk body parts. A hypernetwork adapts abstractions to new locomotion policies; tested in simulation and on a Unitree Go2.",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "CoEgoGuide: Learning Handler-Aware Navigation for Robot Guide Dogs from Paired Robot and Human Egocentric Views",
+      "authors": [
+        "Ruiping Liu",
+        "Wenjun Zhan",
+        "Moyang Li",
+        "Peter Seungjune Lee",
+        "Silas Gramlich",
+        "Qian Yin",
+        "Shaofang Quan",
+        "Shiyao Li",
+        "Junwei Zheng",
+        "Jieneng Chen",
+        "Kunyu Peng",
+        "Katja Mombaur",
+        "Daniel Barath",
+        "Rainer Stiefelhagen"
+      ],
+      "year": "2026",
+      "arxiv": "2612.19403",
+      "version": "v1",
+      "doi": "",
+      "pdf": "https://arxiv.org/pdf/2612.19403v1",
+      "scope": "locomotion",
+      "topics": [
+        "systems",
+        "learning"
+      ],
+      "subtopics": [
+        "vision",
+        "scene",
+        "perceptive-locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Pairs quadruped egocentric recordings with handler chest-camera views to learn handler-aware guide-dog navigation. The dataset covers 178 trajectories in three cities; specific quadruped model is not named in the abstract.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary abstract and metadata",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Distillation-Based CTDE for Collaborative Transportation of Unknown Objects Across Team Sizes with Local Collision Avoidance",
+      "authors": [
+        "Francesca Bray",
+        "Cesar Cadena",
+        "Marco Hutter"
+      ],
+      "year": "2026",
+      "arxiv": "2612.24553",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.24553v1",
+      "pdf": "https://arxiv.org/pdf/2612.24553v1",
+      "scope": "adjacent",
+      "topics": [
+        "learning",
+        "control"
+      ],
+      "subtopics": [
+        "rl",
+        "contact",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Uses centralized training and decentralized execution with teacher-student distillation for quadruped teams transporting unknown objects while avoiding local collisions. Evaluates teams of two and three quadrupeds; model and physical testing are not specified in the abstract.",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-16",
+        "published": "",
+        "sourceUpdated": "",
+        "evidenceDepth": "primary arXiv abstract",
+        "overviewStatus": "Not yet checked",
+        "citationStatus": "Library addition only; not cited in review"
+      }
     }
   ]
 }

@@ -1,0 +1,492 @@
+{
+  "runDate": "2026-12-16",
+  "completedDate": "2026-12-16",
+  "windowStart": "2026-12-04",
+  "windowEnd": "2026-12-16",
+  "overlapDays": 7,
+  "lastSuccessfulSearchThrough": "2026-12-16",
+  "added": 21,
+  "baseRecords": 245,
+  "customRecords": 84,
+  "combinedRecords": 329,
+  "scopeCountsAdded": {
+    "direct": 4,
+    "adjacent": 3,
+    "locomotion": 13,
+    "survey": 1
+  },
+  "researchDirections": {
+    "quadrupedalLocoManipulation": 4,
+    "quadrupedLocomotionAndGait": 8,
+    "perceptionNavigationAndExploration": 6,
+    "contactAndTeamCoordination": 2,
+    "relatedReviews": 1
+  },
+  "resourcesAdded": {
+    "codeLinks": 0,
+    "verifiedOpenSourceLicenses": 0,
+    "projectHomepages": 3,
+    "overviewFigures": 0
+  },
+  "reviewCutoffChanged": false,
+  "publicImportEnabled": false,
+  "searchMethods": [
+    "Screened arXiv Robotics (cs.RO) results and targeted searches across quadruped locomotion, manipulation, loco-manipulation, WBC, MPC, RL, imitation, perception, contact and review topics.",
+    "Searched a seven-day overlap (2026-12-04 to 2026-12-10) because newly indexed records may appear after an earlier check; screened through 2026-12-16.",
+    "Verified included paper titles, authors, abstracts, methods, robot models and experiment settings against primary arXiv, publisher or author project sources where available.",
+    "Used Awesome-Quadruped-with-Manipulator and Awesome Loco-Manipulation as discovery lists only; list entries were not treated as evidence.",
+    "Deduplicated via the production parser against all 245 base and 63 previous overlay records, using DOI, version-independent arXiv ID, normalized title and stable ID."
+  ],
+  "searchCounts": {
+    "arxivRecordsScreened": 46,
+    "arxivAdditions": 16,
+    "publisherRecordsReviewed": 7,
+    "publisherAdditions": 5,
+    "awesomeListsReviewed": 2
+  },
+  "sourceURLs": [
+    "https://arxiv.org/search/?query=quadruped&searchtype=all&abstracts=show&order=-announced_date_first&size=200",
+    "https://arxiv.org/abs/2612.16946",
+    "https://arxiv.org/abs/2612.16279",
+    "https://arxiv.org/abs/2612.14899",
+    "https://arxiv.org/abs/2612.13137",
+    "https://arxiv.org/abs/2612.11864",
+    "https://arxiv.org/abs/2612.06980",
+    "https://arxiv.org/abs/2612.17195",
+    "https://arxiv.org/abs/2612.24553",
+    "https://arxiv.org/abs/2612.23745",
+    "https://arxiv.org/abs/2612.23528",
+    "https://arxiv.org/abs/2612.21441",
+    "https://arxiv.org/abs/2612.20830",
+    "https://arxiv.org/abs/2612.20170",
+    "https://arxiv.org/abs/2612.19599",
+    "https://arxiv.org/abs/2612.19473",
+    "https://arxiv.org/abs/2612.19403",
+    "https://doi.org/10.1002/jomd.70037",
+    "https://doi.org/10.1007/s12555-026-00236-x",
+    "https://www.mdpi.com/1424-8220/26/24/7760",
+    "https://www.mdpi.com/2076-0825/15/12/652",
+    "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.2014471/full",
+    "https://github.com/KolaKivy/Awesome-Quadruped-with-Manipulator",
+    "https://github.com/aCodeDog/awesome-loco-manipulation"
+  ],
+  "addedIDs": [
+    "IMPORTC33980C33F64ECE0",
+    "IMPORT00C62AC36283CA57",
+    "IMPORTAB2194D4DBCD32ED",
+    "IMPORT24975DDDAD754729",
+    "IMPORTEBC155ECF353784C",
+    "IMPORT489BB0AF5E27C675",
+    "IMPORTB9C7A7BCF18CD3E9",
+    "IMPORTE749F8D7093F6D2F",
+    "IMPORTA62E098814BA0F44",
+    "IMPORTAE04E085FB6A2E07",
+    "IMPORTBE4FDDB78801EF50",
+    "IMPORT94D721C1EA380F00",
+    "IMPORT5B2F391839747BB7",
+    "IMPORT6CF57E1843A63CD8",
+    "IMPORTDFEC9C2A2EF42CE8",
+    "IMPORT4D724F214F669DB1",
+    "IMPORT11A2A6212DC1AAF2",
+    "IMPORT724FE7AB1EEFF1A7",
+    "IMPORT692BC8AB199F8014",
+    "IMPORT6921B8AB1997105F",
+    "IMPORT9E907941FCD6D289"
+  ],
+  "changes": [
+    {
+      "id": "IMPORTC33980C33F64ECE0",
+      "arxiv": "2612.16946",
+      "doi": "",
+      "title": "Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "contact",
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "resources": []
+    },
+    {
+      "id": "IMPORT00C62AC36283CA57",
+      "arxiv": "2612.16279",
+      "doi": "",
+      "title": "Informing the Base Policy with Manipulator State for Coordinated Quadrupedal Loco-Manipulation",
+      "scope": "direct",
+      "topics": [
+        "rl",
+        "wbc",
+        "long-horizon"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "resources": []
+    },
+    {
+      "id": "IMPORTAB2194D4DBCD32ED",
+      "arxiv": "2612.14899",
+      "doi": "",
+      "title": "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "resources": []
+    },
+    {
+      "id": "IMPORT24975DDDAD754729",
+      "arxiv": "2612.13137",
+      "doi": "",
+      "title": "Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree AS2"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "resources": []
+    },
+    {
+      "id": "IMPORTEBC155ECF353784C",
+      "arxiv": "2612.11864",
+      "doi": "",
+      "title": "Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots",
+      "scope": "locomotion",
+      "topics": [
+        "wbc",
+        "trajectory",
+        "imitation",
+        "agility"
+      ],
+      "platforms": [
+        "ZW1"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "resources": []
+    },
+    {
+      "id": "IMPORT489BB0AF5E27C675",
+      "arxiv": "2612.06980",
+      "doi": "",
+      "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
+      "scope": "direct",
+      "topics": [
+        "rl",
+        "imitation",
+        "long-horizon"
+      ],
+      "platforms": [
+        "Unitree B1"
+      ],
+      "arms": [
+        "Unitree Z1"
+      ],
+      "setting": "simulation",
+      "resources": []
+    },
+    {
+      "id": "IMPORTB9C7A7BCF18CD3E9",
+      "arxiv": "2612.17195",
+      "doi": "",
+      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "scope": "adjacent",
+      "topics": [
+        "rl",
+        "hybrid",
+        "contact"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "resources": [
+        "https://mbrl-through-hybrid-transitions.netlify.app/"
+      ]
+    },
+    {
+      "id": "IMPORTE749F8D7093F6D2F",
+      "arxiv": "",
+      "doi": "10.1002/jomd.70037",
+      "title": "Design and Analysis of a Bioinspired Quadrupedal Crawling Robot With a Movable Trunk",
+      "scope": "locomotion",
+      "topics": [
+        "locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "resources": []
+    },
+    {
+      "id": "IMPORTA62E098814BA0F44",
+      "arxiv": "",
+      "doi": "10.1007/s12555-026-00236-x",
+      "title": "Failure Diagnosis and Action\u2013Perception Alignment for Limited-FoV Depth Navigation of Quadruped Robots",
+      "scope": "locomotion",
+      "topics": [
+        "vision",
+        "perceptive-locomotion",
+        "rl"
+      ],
+      "platforms": [
+        "ANYmal-C"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "resources": []
+    },
+    {
+      "id": "IMPORTAE04E085FB6A2E07",
+      "arxiv": "",
+      "doi": "10.3390/s26247760",
+      "title": "A Two-Dimensional PDR Method for Quadruped Robots Based on Same-Side Dual-Foot Quaternion Constraints and Dual-LSTM Temporal Modelling",
+      "scope": "locomotion",
+      "topics": [
+        "vision",
+        "evaluation"
+      ],
+      "platforms": [
+        "Xiaomi CyberDog"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "resources": []
+    },
+    {
+      "id": "IMPORTBE4FDDB78801EF50",
+      "arxiv": "",
+      "doi": "10.3390/act15120652",
+      "title": "Task-Constrained Visibility-Guided Hierarchical Search for Post-Navigation Local Observation Recovery in Quadruped Robot Inspection",
+      "scope": "locomotion",
+      "topics": [
+        "vision",
+        "scene"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "resources": []
+    },
+    {
+      "id": "IMPORT94D721C1EA380F00",
+      "arxiv": "",
+      "doi": "10.3389/frobt.2026.2014471",
+      "title": "Energy-aware learning for legged robotics: a review",
+      "scope": "survey",
+      "topics": [
+        "survey",
+        "rl"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "resources": []
+    },
+    {
+      "id": "IMPORT5B2F391839747BB7",
+      "arxiv": "2612.23745",
+      "doi": "",
+      "title": "TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "vision",
+        "perceptive-locomotion",
+        "transfer"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "resources": []
+    },
+    {
+      "id": "IMPORT6CF57E1843A63CD8",
+      "arxiv": "2612.23528",
+      "doi": "",
+      "title": "See2Push: Distilling Privileged Policies into Point-Cloud Policies for Non-Prehensile Loco-Manipulation",
+      "scope": "direct",
+      "topics": [
+        "rl",
+        "imitation",
+        "contact",
+        "vision"
+      ],
+      "platforms": [
+        "Boston Dynamics Spot"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "resources": [
+        "https://rpm-lab-umn.github.io/"
+      ]
+    },
+    {
+      "id": "IMPORTDFEC9C2A2EF42CE8",
+      "arxiv": "2612.21441",
+      "doi": "",
+      "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
+      "scope": "direct",
+      "topics": [
+        "wbc",
+        "rl",
+        "vision",
+        "long-horizon",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "resources": []
+    },
+    {
+      "id": "IMPORT4D724F214F669DB1",
+      "arxiv": "2612.20830",
+      "doi": "",
+      "title": "Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments",
+      "scope": "locomotion",
+      "topics": [
+        "scene",
+        "vision",
+        "perceptive-locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "resources": [
+        "https://zhechen003.github.io/Quad-Explorer/"
+      ]
+    },
+    {
+      "id": "IMPORT11A2A6212DC1AAF2",
+      "arxiv": "2612.20170",
+      "doi": "",
+      "title": "TrickDog: Learning Quadrupedal Skateboarding Tricks via Interaction-Gated Reference Progress",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "imitation",
+        "agility"
+      ],
+      "platforms": [
+        "Unitree A1"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "resources": []
+    },
+    {
+      "id": "IMPORT724FE7AB1EEFF1A7",
+      "arxiv": "2612.19599",
+      "doi": "",
+      "title": "Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery",
+      "scope": "adjacent",
+      "topics": [
+        "contact",
+        "evaluation"
+      ],
+      "platforms": [
+        "ANYmal"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "resources": []
+    },
+    {
+      "id": "IMPORT692BC8AB199F8014",
+      "arxiv": "2612.19473",
+      "doi": "",
+      "title": "Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain",
+      "scope": "locomotion",
+      "topics": [
+        "vision",
+        "perceptive-locomotion",
+        "transfer"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "resources": []
+    },
+    {
+      "id": "IMPORT6921B8AB1997105F",
+      "arxiv": "2612.19403",
+      "doi": "",
+      "title": "CoEgoGuide: Learning Handler-Aware Navigation for Robot Guide Dogs from Paired Robot and Human Egocentric Views",
+      "scope": "locomotion",
+      "topics": [
+        "vision",
+        "scene",
+        "perceptive-locomotion"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "resources": []
+    },
+    {
+      "id": "IMPORT9E907941FCD6D289",
+      "arxiv": "2612.24553",
+      "doi": "",
+      "title": "Distillation-Based CTDE for Collaborative Transportation of Unknown Objects Across Team Sizes with Local Collision Avoidance",
+      "scope": "adjacent",
+      "topics": [
+        "rl",
+        "contact",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "simulation",
+      "resources": []
+    }
+  ],
+  "skippedOrExcluded": [
+    {
+      "title": "Simultaneous planning of contact locations and swing motion of wheel-legged robot using parametric mixed-integer nonlinear programming",
+      "source": "https://doi.org/10.1007/s11370-026-00760-z",
+      "reason": "Publisher issue metadata places it in January 2027; publication falls outside the 2026-12-16 search window."
+    },
+    {
+      "title": "Humanoid-only, biped-only and generic robot-learning records returned by the broad arXiv and publisher queries",
+      "reason": "Excluded because they do not provide quadruped/legged evidence matching this catalog scope."
+    },
+    {
+      "title": "Learning Natural Quadruped Locomotion: Token by Token",
+      "source": "https://doi.org/10.1088/1748-3190/aeceed",
+      "reason": "Publisher page could not be retrieved for validating its abstract and methods during this run; retained as a pending source rather than adding a summary from secondary metadata."
+    }
+  ],
+  "limitations": [
+    "Targeted search is not an exhaustive systematic review; the search window, discovery lists, and primary sources are logged for reproducibility.",
+    "Robot and manipulator models are left blank where the primary abstract does not name them.",
+    "No code repository was added because no direct author-linked repository was verified during this run; no open-source label was assigned without license evidence.",
+    "Project links were included only where cited by the paper; overview figures were not added because figure-image provenance/redistribution was not independently checked.",
+    "Database additions are library-only and do not imply citation in the manuscript.",
+    "No local PDFs, manuscript, public importing behavior, or review cutoff were changed."
+  ],
+  "validation": [
+    "Production parser accepted the complete 84-record overlay against 245 base records with zero errors, warnings, duplicates, or stable-ID collisions.",
+    "The 21 additions passed importer validation against the prior overlay; DOI, version-independent arXiv ID, and normalized title dedupe checks passed.",
+    "Resource index contains 329 catalog rows (plus header), parsed as eight columns, with all prior rows retained.",
+    "The production library query returned one exact See2Push match; parsed detail includes its summary, direct scope, Spot platform, and project link; BibTeX export produced a citation with title and arXiv identifier. Checked with the production importer/data representation."
+  ],
+  "pagesDeployment": ""
+}
