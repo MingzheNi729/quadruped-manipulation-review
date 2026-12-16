@@ -486,7 +486,8 @@
     "Production parser accepted the complete 84-record overlay against 245 base records with zero errors, warnings, duplicates, or stable-ID collisions.",
     "The 21 additions passed importer validation against the prior overlay; DOI, version-independent arXiv ID, and normalized title dedupe checks passed.",
     "Resource index contains 329 catalog rows (plus header), parsed as eight columns, with all prior rows retained.",
-    "The production library query returned one exact See2Push match; parsed detail includes its summary, direct scope, Spot platform, and project link; BibTeX export produced a citation with title and arXiv identifier. Checked with the production importer/data representation."
+    "GitHub Pages deployment 49891362302 succeeded. The live overlay returned HTTP 200 with 84 custom records including arXiv:2612.23528. Browser verification found the 329-paper library, returned exactly one See2Push search result, opened its detail with primary source/platform/project fields, and invoked filtered BibTeX export.",
+    "Live site confirmed its library cutoff remains 2026.09.08; the update changed catalog data only."
   ],
-  "pagesDeployment": ""
+  "pagesDeployment": "https://github.com/MingzheNi729/quadruped-manipulation-review/actions/runs/49891362302"
 }
