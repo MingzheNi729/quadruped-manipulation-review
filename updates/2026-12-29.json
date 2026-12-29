@@ -425,7 +425,7 @@
     "Production parser accepted the 100-record overlay against 245 base records with no errors, warnings, duplicates or ID collisions.",
     "Resource index contains 345 rows; prior rows and IDs retained.",
     "Maintainer verification is restored only for the repository-managed overlay with dated source and license evidence; general importer still discards license claims.",
-    "Browser and deployment verification pending."
+    "Published Pages returned HTTP 200 for the catalog, overlay, application and update log. Browser verified a new paper search, detail, license and overview links, and triggered filtered BibTeX export; production export generation was also checked locally."
   ],
-  "pagesDeployment": ""
+  "pagesDeployment": "https://github.com/MingzheNi729/quadruped-manipulation-review/actions/runs/52538885784"
 }
