@@ -1,0 +1,431 @@
+{
+  "runDate": "2026-12-29",
+  "completedDate": "2026-12-29",
+  "windowStart": "2026-12-10",
+  "windowEnd": "2026-12-29",
+  "overlapDays": 7,
+  "lastSuccessfulSearchThrough": "2026-12-29",
+  "added": 16,
+  "baseRecords": 245,
+  "customRecords": 100,
+  "combinedRecords": 345,
+  "scopeCountsAdded": {
+    "direct": 0,
+    "adjacent": 4,
+    "locomotion": 11,
+    "survey": 1
+  },
+  "resourcesAdded": {
+    "codeLinks": 2,
+    "verifiedOpenSourceLicenses": 2,
+    "projectHomepages": 3,
+    "overviewFigures": 6
+  },
+  "reviewCutoffChanged": false,
+  "publicImportEnabled": false,
+  "searchMethods": [
+    "Screened daily arXiv robotics discovery feeds and targeted primary arXiv abstracts and full texts across locomotion, manipulation, WBC, MPC, RL, imitation, perception and contact. Feed dates can differ from submission dates.",
+    "Searched Crossref journal metadata and publisher pages for formal publications and reviews; revisited the previously pending IOP article whose accepted manuscript is now accessible.",
+    "Checked awesome quadruped/manipulation lists for discovery only, and verified paper facts against primary records.",
+    "Checked author project pages and GitHub license metadata plus license files for the PRISM code and SSQP solver library.",
+    "Verified figure captions in original arXiv HTML and checked that six source-linked PNGs returned HTTP 200. No PDF library was published.",
+    "Deduplicated DOI, version-independent arXiv identifier and normalized title with the production importer."
+  ],
+  "sourceURLs": [
+    "https://github.com/KolaKivy/Awesome-Quadruped-with-Manipulator",
+    "https://github.com/aCodeDog/awesome-loco-manipulation",
+    "https://api.crossref.org/works?query.bibliographic=quadruped%20locomotion",
+    "https://iopscience.iop.org/article/10.1088/1748-3190/aeceed/meta",
+    "https://api.crossref.org/works/10.1108/ria-04-2026-0194",
+    "https://spj.science.org/doi/10.1126/scirobotics.aej8964",
+    "https://github.com/prism-locomotion/prism/blob/main/LICENSE",
+    "https://github.com/upatras-lar/ssqp/blob/main/LICENSE",
+    "https://arxiv.org/abs/2612.31010v1",
+    "https://arxiv.org/abs/2612.34551v1",
+    "https://arxiv.org/abs/2612.33957v1",
+    "https://arxiv.org/abs/2612.33888v1",
+    "https://arxiv.org/abs/2612.33859v1",
+    "https://arxiv.org/abs/2612.34900v1",
+    "https://arxiv.org/abs/2612.37229v1",
+    "https://arxiv.org/abs/2612.38079v1",
+    "https://arxiv.org/abs/2612.40820v1",
+    "https://arxiv.org/abs/2612.40524v1",
+    "https://arxiv.org/abs/2612.42141v1",
+    "https://arxiv.org/abs/2612.44241v1",
+    "https://arxiv.org/abs/2612.43811v1",
+    "https://doi.org/10.1088/1748-3190/aeceed",
+    "https://doi.org/10.1108/ria-04-2026-0194",
+    "https://doi.org/10.1126/scirobotics.aej8964",
+    "https://acpoll.github.io/research/learning-based-cost-functions/",
+    "https://prism-locomotion.github.io/",
+    "https://eth-pbl.github.io/quadruped-guide-robot/"
+  ],
+  "addedIDs": [
+    "IMPORT5F749B4D795AAB1D",
+    "IMPORTAEBE1F35227D081C",
+    "IMPORT0295515EEEF37BE1",
+    "IMPORTF9C69D5EE9EC001E",
+    "IMPORTF9D79A5EE9FA6E38",
+    "IMPORTD152CE35360E27EE",
+    "IMPORT388E4C3DFD218049",
+    "IMPORTE99AF897E3D6945D",
+    "IMPORT173D2D1835DB427A",
+    "IMPORTFE0CA01827D07D49",
+    "IMPORTF089E327863A6106",
+    "IMPORT63A2883971A469E1",
+    "IMPORT57C8F0304D50E235",
+    "IMPORT6C17E36D114CA00A",
+    "IMPORTF861FA30A47CD58E",
+    "IMPORTD52ECB54E57D54A2"
+  ],
+  "changes": [
+    {
+      "id": "IMPORT5F749B4D795AAB1D",
+      "title": "Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains",
+      "arxiv": "2612.31010",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "mpc",
+        "trajectory",
+        "vision",
+        "locomotion"
+      ],
+      "platforms": [
+        "ANYmal-D"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [
+        "https://acpoll.github.io/research/learning-based-cost-functions/"
+      ],
+      "overview": "https://arxiv.org/html/2612.31010v1/new_deployment_figure.png"
+    },
+    {
+      "id": "IMPORTAEBE1F35227D081C",
+      "title": "GWO-SVPIO: STL-Guided Grey Wolf Noise Adaptation for Quadruped Locomotion",
+      "arxiv": "2612.34551",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "hybrid",
+        "locomotion"
+      ],
+      "platforms": [
+        "ANYmal-C",
+        "Unitree Go2 Air"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    },
+    {
+      "id": "IMPORT0295515EEEF37BE1",
+      "title": "Tell Me What You See: AR-enhanced Quadruped Load-Aware Transportation System",
+      "arxiv": "2612.33957",
+      "doi": "",
+      "scope": "adjacent",
+      "topics": [
+        "vision",
+        "scene",
+        "rl",
+        "evaluation"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": "https://arxiv.org/html/2612.33957v1/fig/lead_re.png"
+    },
+    {
+      "id": "IMPORTF9C69D5EE9EC001E",
+      "title": "ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning",
+      "arxiv": "2612.33888",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "vision",
+        "perceptive-locomotion"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": "https://arxiv.org/html/2612.33888v1/figure/Framework.png"
+    },
+    {
+      "id": "IMPORTF9D79A5EE9FA6E38",
+      "title": "SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints",
+      "arxiv": "2612.33859",
+      "doi": "",
+      "scope": "adjacent",
+      "topics": [
+        "vision",
+        "scene",
+        "contact",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    },
+    {
+      "id": "IMPORTD152CE35360E27EE",
+      "title": "TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms",
+      "arxiv": "2612.34900",
+      "doi": "",
+      "scope": "adjacent",
+      "topics": [
+        "scene",
+        "tamp",
+        "vision"
+      ],
+      "platforms": [],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    },
+    {
+      "id": "IMPORT388E4C3DFD218049",
+      "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
+      "arxiv": "2612.37229",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "imitation",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "TinyDog"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    },
+    {
+      "id": "IMPORTE99AF897E3D6945D",
+      "title": "Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion",
+      "arxiv": "2612.38079",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "wbc",
+        "mpc",
+        "trajectory",
+        "contact",
+        "vision",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "code": [
+        "https://github.com/upatras-lar/ssqp"
+      ],
+      "projects": [],
+      "overview": "https://arxiv.org/html/2612.38079v1/overview.png"
+    },
+    {
+      "id": "IMPORT173D2D1835DB427A",
+      "title": "Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention",
+      "arxiv": "2612.40820",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "transfer",
+        "locomotion",
+        "trajectory"
+      ],
+      "platforms": [
+        "Unitree AS2"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    },
+    {
+      "id": "IMPORTFE0CA01827D07D49",
+      "title": "A Differentiable Stabilization Layer for Blind Quadruped Stair Locomotion",
+      "arxiv": "2612.40524",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "rl",
+        "contact",
+        "hybrid",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": "https://arxiv.org/html/2612.40524v1/framework.png"
+    },
+    {
+      "id": "IMPORTF089E327863A6106",
+      "title": "PRISM: A Gait-Preserving Fourier Motion Prior for Quadrupedal Locomotion on Complex Terrain",
+      "arxiv": "2612.42141",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "imitation",
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "code": [
+        "https://github.com/prism-locomotion/prism"
+      ],
+      "projects": [
+        "https://prism-locomotion.github.io/"
+      ],
+      "overview": "https://arxiv.org/html/2612.42141v1/prism_overview.png"
+    },
+    {
+      "id": "IMPORT63A2883971A469E1",
+      "title": "A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users",
+      "arxiv": "2612.44241",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "scene",
+        "vision",
+        "tamp",
+        "evaluation"
+      ],
+      "platforms": [
+        "Unitree A1"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [
+        "https://eth-pbl.github.io/quadruped-guide-robot/"
+      ],
+      "overview": ""
+    },
+    {
+      "id": "IMPORT57C8F0304D50E235",
+      "title": "Slope-Aware Resistive Force Theory for Learning Quadruped Locomotion on Loose Granular Slopes",
+      "arxiv": "2612.43811",
+      "doi": "",
+      "scope": "locomotion",
+      "topics": [
+        "contact",
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Aliengo"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    },
+    {
+      "id": "IMPORT6C17E36D114CA00A",
+      "title": "Learning Natural Quadruped Locomotion: Token by Token",
+      "arxiv": "",
+      "doi": "10.1088/1748-3190/aeceed",
+      "scope": "locomotion",
+      "topics": [
+        "imitation",
+        "locomotion",
+        "transfer"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    },
+    {
+      "id": "IMPORTF861FA30A47CD58E",
+      "title": "Learning to walk and grasp: a geometry-regularized framework for hybrid-contact quadruped locomotion",
+      "arxiv": "",
+      "doi": "10.1108/ria-04-2026-0194",
+      "scope": "adjacent",
+      "topics": [
+        "rl",
+        "contact",
+        "imitation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    },
+    {
+      "id": "IMPORTD52ECB54E57D54A2",
+      "title": "Legged robots for the next decade: From locomotion to mission-ready systems",
+      "arxiv": "",
+      "doi": "10.1126/scirobotics.aej8964",
+      "scope": "survey",
+      "topics": [
+        "survey",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "code": [],
+      "projects": [],
+      "overview": ""
+    }
+  ],
+  "skippedOrExcluded": [
+    {
+      "source": "https://arxiv.org/abs/2612.28140",
+      "reason": "Single-legged actuator transfer experiment; no quadruped evaluation."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.40433",
+      "reason": "HalfCheetah contact-gradient experiment; no quadruped evaluation identified."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.16210",
+      "reason": "Generic legged following; a quadruped platform could not be established from the paper."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.39072",
+      "reason": "Platform sizing/design only; outside this locomotion and manipulation update."
+    }
+  ],
+  "limitations": [
+    "Targeted discovery is not exhaustive. Robot models remain blank when not verified.",
+    "The SSQP repository is a solver library, not a claim that the entire paper controller is released.",
+    "Library additions do not imply manuscript citations. Review cutoff, manuscript, public import behavior and local PDFs were unchanged."
+  ],
+  "validation": [
+    "Production parser accepted the 100-record overlay against 245 base records with no errors, warnings, duplicates or ID collisions.",
+    "Resource index contains 345 rows; prior rows and IDs retained.",
+    "Maintainer verification is restored only for the repository-managed overlay with dated source and license evidence; general importer still discards license claims.",
+    "Browser and deployment verification pending."
+  ],
+  "pagesDeployment": ""
+}

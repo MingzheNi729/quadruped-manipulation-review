@@ -4157,6 +4157,836 @@
         "overviewStatus": "Not yet checked",
         "citationStatus": "Library addition only; not cited in review"
       }
+    },
+    {
+      "title": "Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains",
+      "authors": [
+        "Anton Pollak",
+        "Fabio Hübel",
+        "Pascal Roth",
+        "Jonas Frey",
+        "Cesar Cadena",
+        "Marco Hutter"
+      ],
+      "year": "2026",
+      "arxiv": "2612.31010",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.31010v1",
+      "pdf": "https://arxiv.org/pdf/2612.31010v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "systems"
+      ],
+      "subtopics": [
+        "mpc",
+        "trajectory",
+        "vision",
+        "locomotion"
+      ],
+      "platforms": [
+        "ANYmal-D"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Trains an iterations-to-go predictor from optimization traces and differentiates it alongside a learned forward dynamics model to guide finite-horizon navigation in confined terrain. Compares against sampling planners in simulation and demonstrates closed-loop behavior on an ANYmal-D.",
+      "hardwareEvidence": "Trains an iterations-to-go predictor from optimization traces and differentiates it alongside a learned forward dynamics model to guide finite-horizon navigation in confined terrain. Compares against sampling planners in simulation and demonstrates closed-loop behavior on an ANYmal-D.",
+      "hardwareSource": "https://arxiv.org/html/2612.31010v1",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://acpoll.github.io/research/learning-based-cost-functions/",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2612.31010v1",
+            "verifiedAt": "2026-12-29"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/18",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2612.31010v1/new_deployment_figure.png",
+        "source": "https://arxiv.org/html/2612.31010v1",
+        "figureLabel": "Figure 2",
+        "caption": "Framework overview: learned dynamics and iterations-to-go guide trajectory optimization and deployment.",
+        "alt": "Framework overview: learned dynamics and iterations-to-go guide trajectory optimization and deployment."
+      }
+    },
+    {
+      "title": "GWO-SVPIO: STL-Guided Grey Wolf Noise Adaptation for Quadruped Locomotion",
+      "authors": [
+        "Mohsen Omidi",
+        "Bryan Duggan",
+        "Maria Chiara Leva",
+        "Brian Vaughan"
+      ],
+      "year": "2026",
+      "arxiv": "2612.34551",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.34551v1",
+      "pdf": "https://arxiv.org/pdf/2612.34551v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "hybrid",
+        "locomotion"
+      ],
+      "platforms": [
+        "ANYmal-C",
+        "Unitree Go2 Air"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Uses signal temporal logic robustness to adapt exploration noise around a fixed locomotion policy with a grey wolf optimizer. Reports ANYmal-C simulation and a distinct command-level deployment on a Go2 Air; the slippery simulation condition remained unsatisfied.",
+      "hardwareEvidence": "Uses signal temporal logic robustness to adapt exploration noise around a fixed locomotion policy with a grey wolf optimizer. Reports ANYmal-C simulation and a distinct command-level deployment on a Go2 Air; the slippery simulation condition remained unsatisfied.",
+      "hardwareSource": "https://arxiv.org/html/2612.34551v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/21",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Tell Me What You See: AR-enhanced Quadruped Load-Aware Transportation System",
+      "authors": [
+        "Qi Yin",
+        "Yuhai Wang",
+        "Xiaoli Zhang",
+        "Yang Ye",
+        "Yangming Shi"
+      ],
+      "year": "2026",
+      "arxiv": "2612.33957",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.33957v1",
+      "pdf": "https://arxiv.org/pdf/2612.33957v1",
+      "scope": "adjacent",
+      "topics": [
+        "systems",
+        "learning"
+      ],
+      "subtopics": [
+        "vision",
+        "scene",
+        "rl",
+        "evaluation"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Combines a load-aware navigation policy with augmented-reality human input and a vision-language model to estimate payload geometry. Reports simulation, real-world transportation and a 13-participant user study.",
+      "hardwareEvidence": "Combines a load-aware navigation policy with augmented-reality human input and a vision-language model to estimate payload geometry. Reports simulation, real-world transportation and a 13-participant user study.",
+      "hardwareSource": "https://arxiv.org/html/2612.33957v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/21",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2612.33957v1/fig/lead_re.png",
+        "source": "https://arxiv.org/html/2612.33957v1",
+        "figureLabel": "Figure 1",
+        "caption": "System overview of load-aware quadruped transportation with augmented reality.",
+        "alt": "System overview of load-aware quadruped transportation with augmented reality."
+      }
+    },
+    {
+      "title": "ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning",
+      "authors": [
+        "Qi Yin",
+        "Meida Chen",
+        "Yangming Shi"
+      ],
+      "year": "2026",
+      "arxiv": "2612.33888",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.33888v1",
+      "pdf": "https://arxiv.org/pdf/2612.33888v1",
+      "scope": "locomotion",
+      "topics": [
+        "systems",
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "vision",
+        "perceptive-locomotion"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Trains a low-level terrain locomotion controller and a high-level visual velocity policy in two stages for construction-site navigation. Evaluates against a modular baseline using construction scenarios and a Go2 camera setup.",
+      "hardwareEvidence": "Trains a low-level terrain locomotion controller and a high-level visual velocity policy in two stages for construction-site navigation. Evaluates against a modular baseline using construction scenarios and a Go2 camera setup.",
+      "hardwareSource": "https://arxiv.org/html/2612.33888v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/21",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2612.33888v1/figure/Framework.png",
+        "source": "https://arxiv.org/html/2612.33888v1",
+        "figureLabel": "Figure 2",
+        "caption": "Overview of the perception-to-command navigation framework for a quadruped.",
+        "alt": "Overview of the perception-to-command navigation framework for a quadruped."
+      }
+    },
+    {
+      "title": "SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints",
+      "authors": [
+        "Yanlai Yan",
+        "Feng Zhu",
+        "Jiarui Lv",
+        "Haitao Yu",
+        "Zhichao Tian",
+        "Kaihong Chen",
+        "Xiaohong Zhang"
+      ],
+      "year": "2026",
+      "arxiv": "2612.33859",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.33859v1",
+      "pdf": "https://arxiv.org/pdf/2612.33859v1",
+      "scope": "adjacent",
+      "topics": [
+        "systems",
+        "control"
+      ],
+      "subtopics": [
+        "vision",
+        "scene",
+        "contact",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Introduces SmartPNT-WLR, a multisensor wheel-legged mapping dataset, and a LIVO estimator using leg kinematics and wheel speeds to constrain motion through contact transitions. Reports 17 surveys totaling 12.54 km; the exact robot model is not recorded here.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/21",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms",
+      "authors": [
+        "Zhenfeng Gan",
+        "ZhongYang Wu",
+        "Zilong Chen",
+        "Yanbo Chen",
+        "Xueqian Wang",
+        "Houde Liu"
+      ],
+      "year": "2026",
+      "arxiv": "2612.34900",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.34900v1",
+      "pdf": "https://arxiv.org/pdf/2612.34900v1",
+      "scope": "adjacent",
+      "topics": [
+        "systems",
+        "control"
+      ],
+      "subtopics": [
+        "scene",
+        "tamp",
+        "vision"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: TerraPlan learns terrain crossing costs and replans after probing uncertain ground. The authors test a quadruped alongside wheeled and tracked platforms; detailed path-flipper results concern the tracked robot, not the quadruped.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/21",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
+      "authors": [
+        "Jordan Dowdy",
+        "Nicolas Kosanovic",
+        "Jean Chagas Vaz"
+      ],
+      "year": "2026",
+      "arxiv": "2612.37229",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.37229v1",
+      "pdf": "https://arxiv.org/pdf/2612.37229v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "rl",
+        "imitation",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "TinyDog"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: BARK distills privileged interaction and terrain teachers into a recurrent quadruped policy using joint positions alone. A gated residual adds self-recovery; hardware recovery improves from 6/25 to 20/25 trials without hardware fine-tuning.",
+      "hardwareEvidence": "BARK distills privileged interaction and terrain teachers into a recurrent quadruped policy using joint positions alone. A gated residual adds self-recovery; hardware recovery improves from 6/25 to 20/25 trials without hardware fine-tuning.",
+      "hardwareSource": "https://arxiv.org/html/2612.37229v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/22",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion",
+      "authors": [
+        "Nick Karydakis",
+        "Konstantinos Chatzilygeroudis"
+      ],
+      "year": "2026",
+      "arxiv": "2612.38079",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.38079v1",
+      "pdf": "https://arxiv.org/pdf/2612.38079v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "systems"
+      ],
+      "subtopics": [
+        "wbc",
+        "mpc",
+        "trajectory",
+        "contact",
+        "vision",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Jointly optimizes whole-body motion, contact forces and continuous footholds with terrain planes, friction and actuator bounds using reduced inverse dynamics and structure-exploiting SQP. Tests sensed terrain in simulation and on a Go2, including repeated jumps and platform crossings.",
+      "hardwareEvidence": "Jointly optimizes whole-body motion, contact forces and continuous footholds with terrain planes, friction and actuator bounds using reduced inverse dynamics and structure-exploiting SQP. Tests sensed terrain in simulation and on a Go2, including repeated jumps and platform crossings.",
+      "hardwareSource": "https://arxiv.org/html/2612.38079v1",
+      "resources": {
+        "code": [
+          {
+            "url": "https://github.com/upatras-lar/ssqp",
+            "label": "SSQP solver library",
+            "source": "https://lar.upatras.gr/ssqp/",
+            "license": "BSD-3-Clause",
+            "licenseUrl": "https://github.com/upatras-lar/ssqp/blob/main/LICENSE",
+            "openSource": true,
+            "verifiedAt": "2026-12-29"
+          }
+        ],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/23",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2612.38079v1/overview.png",
+        "source": "https://arxiv.org/html/2612.38079v1",
+        "figureLabel": "Figure 1",
+        "caption": "Overview of the terrain-aware whole-body MPC architecture, including mapping, optimization and inverse-dynamics tracking.",
+        "alt": "Overview of the terrain-aware whole-body MPC architecture, including mapping, optimization and inverse-dynamics tracking."
+      }
+    },
+    {
+      "title": "Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention",
+      "authors": [
+        "Yumu Wang"
+      ],
+      "year": "2026",
+      "arxiv": "2612.40820",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.40820v1",
+      "pdf": "https://arxiv.org/pdf/2612.40820v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "control"
+      ],
+      "subtopics": [
+        "rl",
+        "transfer",
+        "locomotion",
+        "trajectory"
+      ],
+      "platforms": [
+        "Unitree AS2"
+      ],
+      "arms": [],
+      "setting": "simulation",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Studies four mechanisms for adapting a receding-horizon stair policy under dynamics shifts: action selection, online identification, tracking compensation and weight plasticity. Uses simulated AS2 geometry and reports trade-offs between target completion and nominal capability retention.",
+      "hardwareEvidence": "Studies four mechanisms for adapting a receding-horizon stair policy under dynamics shifts: action selection, online identification, tracking compensation and weight plasticity. Uses simulated AS2 geometry and reports trade-offs between target completion and nominal capability retention.",
+      "hardwareSource": "https://arxiv.org/html/2612.40820v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/24",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "A Differentiable Stabilization Layer for Blind Quadruped Stair Locomotion",
+      "authors": [
+        "Yuanzhuo Zhang",
+        "Tan Kai Noel Quah",
+        "Yuanshuo Zhang",
+        "Han Boon Siew",
+        "Li King Ho Holden"
+      ],
+      "year": "2026",
+      "arxiv": "2612.40524",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.40524v1",
+      "pdf": "https://arxiv.org/pdf/2612.40524v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning",
+        "control"
+      ],
+      "subtopics": [
+        "rl",
+        "contact",
+        "hybrid",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go1"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Separates history encoding, contact-state prediction and a constrained residual stabilization layer for blind stair ascent. Evaluates in Isaac Lab and on a Go1 on a single indoor staircase; the stabilization layer improves success and recovery time in that setting.",
+      "hardwareEvidence": "Separates history encoding, contact-state prediction and a constrained residual stabilization layer for blind stair ascent. Evaluates in Isaac Lab and on a Go1 on a single indoor staircase; the stabilization layer improves success and recovery time in that setting.",
+      "hardwareSource": "https://arxiv.org/html/2612.40524v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/24",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2612.40524v1/framework.png",
+        "source": "https://arxiv.org/html/2612.40524v1",
+        "figureLabel": "Figure 1",
+        "caption": "Overview of the predictive proprioceptive controller and differentiable stabilization layer.",
+        "alt": "Overview of the predictive proprioceptive controller and differentiable stabilization layer."
+      }
+    },
+    {
+      "title": "PRISM: A Gait-Preserving Fourier Motion Prior for Quadrupedal Locomotion on Complex Terrain",
+      "authors": [
+        "Haozhe Xu",
+        "Hongrui Sang",
+        "Wenhao Feng",
+        "Chenhui Dong",
+        "Yifei Zhao",
+        "Zhipeng Wang",
+        "Bin He"
+      ],
+      "year": "2026",
+      "arxiv": "2612.42141",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.42141v1",
+      "pdf": "https://arxiv.org/pdf/2612.42141v1",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "imitation",
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: PRISM encodes animal gaits with Fourier phases, then preserves inter-limb phase while adapting amplitudes, offsets and bounded joint residuals to terrain. Reports simulation and Go2 tests on stairs, gravel, sand and blocks.",
+      "hardwareEvidence": "PRISM encodes animal gaits with Fourier phases, then preserves inter-limb phase while adapting amplitudes, offsets and bounded joint residuals to terrain. Reports simulation and Go2 tests on stairs, gravel, sand and blocks.",
+      "hardwareSource": "https://arxiv.org/html/2612.42141v1",
+      "resources": {
+        "code": [
+          {
+            "url": "https://github.com/prism-locomotion/prism",
+            "label": "PRISM code",
+            "source": "https://prism-locomotion.github.io/",
+            "license": "BSD-3-Clause",
+            "licenseUrl": "https://github.com/prism-locomotion/prism/blob/main/LICENSE",
+            "openSource": true,
+            "verifiedAt": "2026-12-29"
+          }
+        ],
+        "projects": [
+          {
+            "url": "https://prism-locomotion.github.io/",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2612.42141v1",
+            "verifiedAt": "2026-12-29"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/25",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      },
+      "overview": {
+        "src": "https://arxiv.org/html/2612.42141v1/prism_overview.png",
+        "source": "https://arxiv.org/html/2612.42141v1",
+        "figureLabel": "Figure 2",
+        "caption": "Overview of PRISM: skill pretraining, gait phase representation, terrain adaptation and deployment.",
+        "alt": "Overview of PRISM: skill pretraining, gait phase representation, terrain adaptation and deployment."
+      }
+    },
+    {
+      "title": "A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users",
+      "authors": [
+        "Davide Plozza",
+        "Pietro Bonazzi",
+        "Leonard Lochte-Holtgreven",
+        "Alireza Darvishy",
+        "Michele Magno"
+      ],
+      "year": "2026",
+      "arxiv": "2612.44241",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.44241v1",
+      "pdf": "https://arxiv.org/pdf/2612.44241v1",
+      "scope": "locomotion",
+      "topics": [
+        "systems"
+      ],
+      "subtopics": [
+        "scene",
+        "vision",
+        "tamp",
+        "evaluation"
+      ],
+      "platforms": [
+        "Unitree A1"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Integrates onboard speech, vision and mapped multi-floor navigation with physical handle guidance for blind and low-vision users. A 20-participant study completed 60 tasks; elevator controls remained a source of human assistance.",
+      "hardwareEvidence": "Integrates onboard speech, vision and mapped multi-floor navigation with physical handle guidance for blind and low-vision users. A 20-participant study completed 60 tasks; elevator controls remained a source of human assistance.",
+      "hardwareSource": "https://arxiv.org/html/2612.44241v1",
+      "resources": {
+        "code": [],
+        "projects": [
+          {
+            "url": "https://eth-pbl.github.io/quadruped-guide-robot/",
+            "label": "Project homepage",
+            "source": "https://arxiv.org/abs/2612.44241v1",
+            "verifiedAt": "2026-12-29"
+          }
+        ]
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/28",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Slope-Aware Resistive Force Theory for Learning Quadruped Locomotion on Loose Granular Slopes",
+      "authors": [
+        "Ashutosh Mishra",
+        "Giulio Turrisi",
+        "Victor Barasuol",
+        "Claudio Semini"
+      ],
+      "year": "2026",
+      "arxiv": "2612.43811",
+      "version": "v1",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2612.43811v1",
+      "pdf": "https://arxiv.org/pdf/2612.43811v1",
+      "scope": "locomotion",
+      "topics": [
+        "control",
+        "learning"
+      ],
+      "subtopics": [
+        "contact",
+        "rl",
+        "transfer",
+        "locomotion"
+      ],
+      "platforms": [
+        "Unitree Aliengo"
+      ],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Extends three-dimensional resistive force theory with directional slope effects for loose granular terrain. Trains Aliengo policies and compares rigid-terrain and granular models in simulation and on an unseen Mars-analogue soil slope.",
+      "hardwareEvidence": "Extends three-dimensional resistive force theory with directional slope effects for loose granular terrain. Trains Aliengo policies and compares rigid-terrain and granular models in simulation and on an unseen Mars-analogue soil slope.",
+      "hardwareSource": "https://arxiv.org/html/2612.43811v1",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "published": "2026/12/27",
+        "evidenceDepth": "targeted full text",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Learning Natural Quadruped Locomotion: Token by Token",
+      "authors": [
+        "Michael Drolet",
+        "Lu Liu",
+        "Nico Bohlinger",
+        "Jan Peters",
+        "Oleg Arenz"
+      ],
+      "year": "2026",
+      "arxiv": "",
+      "version": "",
+      "doi": "10.1088/1748-3190/aeceed",
+      "url": "https://doi.org/10.1088/1748-3190/aeceed",
+      "pdf": "",
+      "scope": "locomotion",
+      "topics": [
+        "learning"
+      ],
+      "subtopics": [
+        "imitation",
+        "locomotion",
+        "transfer"
+      ],
+      "platforms": [
+        "Unitree Go2"
+      ],
+      "arms": [],
+      "setting": "hardware",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Retargets animal and controller motions into discrete latent chunks, predicts successive chunks with a transformer and distills motion experts into a proprioceptive student. The physical Go2 executes fifteen motion classes. The accepted manuscript appeared on 15 December.",
+      "hardwareEvidence": "Retargets animal and controller motions into discrete latent chunks, predicts successive chunks with a transformer and distills motion experts into a proprioceptive student. The physical Go2 executes fifteen motion classes. The accepted manuscript appeared on 15 December.",
+      "hardwareSource": "https://iopscience.iop.org/article/10.1088/1748-3190/aeceed/meta",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "evidenceDepth": "publisher abstract and metadata",
+        "source": "https://iopscience.iop.org/article/10.1088/1748-3190/aeceed/meta",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Learning to walk and grasp: a geometry-regularized framework for hybrid-contact quadruped locomotion",
+      "authors": [
+        "Aoyu Zhou",
+        "Yibang Zhou",
+        "Xiangkai Li",
+        "Jianjun Yi"
+      ],
+      "year": "2026",
+      "arxiv": "",
+      "version": "",
+      "doi": "10.1108/ria-04-2026-0194",
+      "url": "https://doi.org/10.1108/ria-04-2026-0194",
+      "pdf": "",
+      "scope": "adjacent",
+      "topics": [
+        "learning",
+        "control"
+      ],
+      "subtopics": [
+        "rl",
+        "contact",
+        "imitation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "mixed",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Combines feasibility-guided expert motion generation with geometry-regularized adversarial motion priors for quadrupeds with gripper-equipped feet. The publisher-deposited abstract reports simulation-to-real transfer; no specific platform is recorded.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "evidenceDepth": "publisher abstract and metadata",
+        "source": "https://api.crossref.org/works/10.1108/ria-04-2026-0194",
+        "citationStatus": "Library addition only; not cited in review"
+      }
+    },
+    {
+      "title": "Legged robots for the next decade: From locomotion to mission-ready systems",
+      "authors": [
+        "Hyeongjun Kim",
+        "Moonkyu Jung",
+        "Filip Bjelonic",
+        "Andrei Cramariuc",
+        "Ioannis Dadiotis",
+        "Victor Klemm",
+        "Choongin Lee",
+        "Marco Hutter",
+        "Jemin Hwangbo"
+      ],
+      "year": "2026",
+      "arxiv": "",
+      "version": "",
+      "doi": "10.1126/scirobotics.aej8964",
+      "url": "https://doi.org/10.1126/scirobotics.aej8964",
+      "pdf": "",
+      "scope": "survey",
+      "topics": [
+        "surveys"
+      ],
+      "subtopics": [
+        "survey",
+        "evaluation"
+      ],
+      "platforms": [],
+      "arms": [],
+      "setting": "not_recorded",
+      "facets": [
+        "December 2026 update"
+      ],
+      "abstract": "Research summary: Reviews the transition from reusable legged skills to scene-grounded tasks and persistent missions. Organizes a roadmap around hardware codesign, locomanipulation, environment modification, uncertain navigation and multirobot cooperation.",
+      "hardwareEvidence": "",
+      "hardwareSource": "",
+      "resources": {
+        "code": [],
+        "projects": []
+      },
+      "maintenance": {
+        "checkedAt": "2026-12-29",
+        "evidenceDepth": "publisher abstract and metadata",
+        "source": "https://spj.science.org/doi/10.1126/scirobotics.aej8964",
+        "citationStatus": "Library addition only; not cited in review"
+      }
     }
   ]
 }
